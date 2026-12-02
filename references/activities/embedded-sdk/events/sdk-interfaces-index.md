@@ -3,7 +3,7 @@
 Open when checking Embedded App SDK setup, methods, commands, authentication, Activity state and events.
 
 - [Open when reading Activity](sdk-interfaces-activity.md).
-SDK Interfaces
+  - [SDK Interfaces](sdk-interfaces-activity.md#source-sdk-interfaces)
 - [Open when reading Assets](sdk-interfaces-assets.md).
 - [Open when reading Application](sdk-interfaces-application.md).
 - [Open when reading Attachment](sdk-interfaces-attachment.md).
@@ -32,5 +32,3 @@ SDK Interfaces
 - [Open when reading GetSkusResponse](get-skus-response.md).
 - [Open when reading GuildMember](sdk-interfaces-guild-member.md).
 - [Open when reading GuildMemberRPC](guild-member-rpc.md).
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

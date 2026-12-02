@@ -1,0 +1,53 @@
+# Guild, preview, widget, member, integration, ban, welcome-screen and onboarding objects
+
+Open when checking guild, preview, widget, member, integration, ban, welcome-screen and onboarding objects.
+
+- <a id="guild-part-1"></a> [Open when reading guild](guild.md).
+- <a id="guild-structure"></a> [Open when reading Guild Structure](guild-object-guild-structure.md).
+  - <a id="guild-object"></a> [Guild Object](guild-object-guild-structure.md#source-guild-object)
+  - <a id="default-message-notification-level"></a> [Default Message Notification Level](guild-object-guild-structure.md#source-default-message-notification-level)
+  - <a id="explicit-content-filter-level"></a> [Explicit Content Filter Level](guild-object-guild-structure.md#source-explicit-content-filter-level)
+  - <a id="mfa-level"></a> [MFA Level](guild-object-guild-structure.md#source-mfa-level)
+- <a id="verification-level"></a> [Open when reading Verification Level](guild-object-verification-level.md).
+  - <a id="guild-age-restriction-level"></a> [Guild Age-Restriction Level](guild-object-verification-level.md#source-guild-age-restriction-level)
+  - <a id="premium-tier"></a> [Premium Tier](guild-object-verification-level.md#source-premium-tier)
+  - <a id="system-channel-flags"></a> [System Channel Flags](guild-object-verification-level.md#source-system-channel-flags)
+  - <a id="guild-features"></a> [Guild Features](guild-object-verification-level.md#source-guild-features)
+- <a id="mutable-guild-features"></a> [Open when reading Mutable Guild Features](mutable-guild-features.md).
+  - <a id="example-guild"></a> [Example Guild](mutable-guild-features.md#source-example-guild)
+- <a id="unavailable-guild-object"></a> [Open when reading Unavailable Guild Object](unavailable-guild-object.md).
+  - <a id="example-unavailable-guild"></a> [Example Unavailable Guild](unavailable-guild-object.md#source-example-unavailable-guild)
+- <a id="guild-preview-structure"></a> [Open when reading Guild Preview Structure](guild-preview-structure.md).
+  - <a id="guild-preview-object"></a> [Guild Preview Object](guild-preview-structure.md#source-guild-preview-object)
+  - <a id="example-guild-preview"></a> [Example Guild Preview](guild-preview-structure.md#source-example-guild-preview)
+- <a id="guild-widget-settings-structure"></a> [Open when reading Guild Widget Settings Structure](guild-widget-settings-structure.md).
+  - <a id="guild-widget-settings-object"></a> [Guild Widget Settings Object](guild-widget-settings-structure.md#source-guild-widget-settings-object)
+  - <a id="example-guild-widget-settings"></a> [Example Guild Widget Settings](guild-widget-settings-structure.md#source-example-guild-widget-settings)
+- <a id="guild-widget-structure"></a> [Open when reading Guild Widget Structure](guild-widget-structure.md).
+  - <a id="guild-widget-object"></a> [Guild Widget Object](guild-widget-structure.md#source-guild-widget-object)
+  - <a id="example-guild-widget"></a> [Example Guild Widget](guild-widget-structure.md#source-example-guild-widget)
+- <a id="guild-member-structure"></a> [Open when reading Guild Member Structure](guild-member-structure.md).
+  - <a id="guild-member-object"></a> [Guild Member Object](guild-member-structure.md#source-guild-member-object)
+  - <a id="example-guild-member"></a> [Example Guild Member](guild-member-structure.md#source-example-guild-member)
+  - <a id="guild-member-flags"></a> [Guild Member Flags](guild-member-structure.md#source-guild-member-flags)
+- <a id="integration-structure"></a> [Open when reading Integration Structure](integration-object-integration-structure.md).
+  - <a id="integration-object"></a> [Integration Object](integration-object-integration-structure.md#source-integration-object)
+  - <a id="integration-expire-behaviors"></a> [Integration Expire Behaviors](integration-object-integration-structure.md#source-integration-expire-behaviors)
+- <a id="integration-account-structure"></a> [Open when reading Integration Account Structure](integration-account-structure.md).
+  - <a id="integration-account-object"></a> [Integration Account Object](integration-account-structure.md#source-integration-account-object)
+- <a id="integration-application-structure"></a> [Open when reading Integration Application Structure](integration-application-structure.md).
+  - <a id="integration-application-object"></a> [Integration Application Object](integration-application-structure.md#source-integration-application-object)
+- <a id="ban-structure"></a> [Open when reading Ban Structure](ban-object-ban-structure.md).
+  - <a id="ban-object"></a> [Ban Object](ban-object-ban-structure.md#source-ban-object)
+  - <a id="example-ban"></a> [Example Ban](ban-object-ban-structure.md#source-example-ban)
+- <a id="welcome-screen-structure"></a> [Open when reading Welcome Screen Structure](welcome-screen-structure.md).
+  - <a id="welcome-screen-object"></a> [Welcome Screen Object](welcome-screen-structure.md#source-welcome-screen-object)
+  - <a id="welcome-screen-channel-structure"></a> [Welcome Screen Channel Structure](welcome-screen-structure.md#source-welcome-screen-channel-structure)
+  - <a id="example-welcome-screen"></a> [Example Welcome Screen](welcome-screen-structure.md#source-example-welcome-screen)
+- <a id="guild-onboarding-object"></a> [Open when reading Guild Onboarding Object](guild-onboarding-object.md).
+  - <a id="guild-onboarding-structure"></a> [Guild Onboarding Structure](guild-onboarding-object.md#source-guild-onboarding-structure)
+  - <a id="onboarding-prompt-structure"></a> [Onboarding Prompt Structure](guild-onboarding-object.md#source-onboarding-prompt-structure)
+  - <a id="prompt-option-structure"></a> [Prompt Option Structure](guild-onboarding-object.md#source-prompt-option-structure)
+  - <a id="onboarding-mode"></a> [Onboarding Mode](guild-onboarding-object.md#source-onboarding-mode)
+  - <a id="prompt-types"></a> [Prompt Types](guild-onboarding-object.md#source-prompt-types)
+- <a id="example-guild-onboarding"></a> [Open when reading Example Guild Onboarding](example-guild-onboarding.md).

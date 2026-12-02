@@ -14,4 +14,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-activities.j
 - Open when looking up Activity launching, entry points, lifecycle, SDK architecture and sample projects. [Activity launching, entry points, lifecycle, SDK architecture and sample projects](activities/lifecycle/activities-index.md).
 - Open when looking up Embedded App SDK setup, methods, commands, authentication, Activity state and events. [Embedded App SDK setup, methods, commands, authentication, Activity state and events](activities/embedded-sdk/methods-commands-and-events-index.md).
 - Open when looking up Embedded App SDK interfaces and enums. [Embedded App SDK interfaces and enums](activities/embedded-sdk/object-interfaces-index.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

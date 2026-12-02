@@ -2,53 +2,61 @@
 
 Open when checking invites/target users and lobby membership, channels, messages and community invites.
 
-<a id="invite-lobby"></a> <a id="overview"></a> <a id="invite-object"></a> <a id="invite-object-1"></a> <a id="invite-structure"></a> <a id="invite-types"></a> <a id="invite-target-types"></a> <a id="guild-invite-flags"></a> - [Open when reading Invite Object](invites/invite-object.md).
-Overview; Invite Structure; Invite Types; Invite Target Types; Guild Invite Flags
-<a id="example-invite-object"></a> - [Open when reading Example Invite Object](invites/example-invite-object.md).
-<a id="invite-metadata-object"></a> <a id="invite-metadata-structure"></a> <a id="example-invite-metadata"></a> - [Open when reading Invite Metadata Object](invites/invite-metadata-object.md).
-Invite Metadata Structure; Example Invite Metadata
-<a id="invite-stage-instance-object"></a> <a id="invite-stage-instance-structure"></a> <a id="example-invite-stage-instance"></a> - [Open when reading Invite Stage Instance Object](invites/invite-stage-instance-object.md).
-Invite Stage Instance Structure; Example Invite Stage Instance
-<a id="get-invite"></a> <a id="query-string-params"></a> - [Open when reading Get Invite](invites/invite-object-get-invite.md).
-Query String Params
-<a id="delete-invite"></a> - [Open when reading Delete Invite](invites/invite-object-delete-invite.md).
-<a id="get-target-users"></a> - [Open when reading Get Target Users](invites/get-target-users.md).
-<a id="update-target-users"></a> <a id="form-params"></a> <a id="example-error-response"></a> - [Open when reading Update Target Users](invites/update-target-users.md).
-Form Params; Example Error Response
-<a id="get-target-users-job-status"></a> <a id="example-response"></a> <a id="status-codes"></a> - [Open when reading Get Target Users Job Status](invites/get-target-users-job-status.md).
-Example Response; Status Codes
-<a id="lobby-object"></a> <a id="lobby-object-1"></a> <a id="lobby-structure"></a> - [Open when reading Lobby Object](lobbies/lobby-object.md).
-Lobby Structure
-<a id="lobby-member-object"></a> <a id="lobby-member-structure"></a> <a id="lobby-member-flags"></a> <a id="example-lobby-object"></a> - [Open when reading Lobby Member Object](lobbies/lobby-member-object.md).
-Lobby Member Structure; Lobby Member Flags; Example Lobby Object
-<a id="create-lobby"></a> - [Open when reading Create Lobby](lobbies/lobby-object-create-lobby.md).
-<a id="json-params"></a> - [Open when reading JSON Params](lobbies/create-lobby-parameters.md).
-<a id="lobby-member-json-params"></a> - [Open when reading Lobby Member JSON Params](lobbies/lobby-member-json-params.md).
-<a id="create-or-join-lobby"></a> - [Open when reading Create or Join Lobby](lobbies/create-or-join-lobby.md).
-<a id="json-params-1"></a> - [Open when reading JSON Params](lobbies/create-or-join-lobby-parameters.md).
-<a id="get-lobby"></a> - [Open when reading Get Lobby](lobbies/lobby-object-get-lobby.md).
-<a id="modify-lobby"></a> - [Open when reading Modify Lobby](lobbies/lobby-object-modify-lobby.md).
-<a id="json-params-2"></a> - [Open when reading JSON Params](lobbies/modify-lobby-parameters.md).
-<a id="delete-lobby"></a> - [Open when reading Delete Lobby](lobbies/lobby-object-delete-lobby.md).
-<a id="add-a-member-to-a-lobby"></a> - [Open when reading Add a Member to a Lobby](lobbies/add-a-member-to-a-lobby.md).
-<a id="json-params-3"></a> - [Open when reading JSON Params](lobbies/add-a-member-to-a-lobby-parameters.md).
-<a id="bulk-update-lobby-members"></a> - [Open when reading Bulk Update Lobby Members](lobbies/bulk-update-lobby-members.md).
-<a id="json-params-4"></a> - [Open when reading JSON Params](lobbies/bulk-update-lobby-members-parameters.md).
-<a id="remove-a-member-from-a-lobby"></a> - [Open when reading Remove a Member from a Lobby](lobbies/remove-a-member-from-a-lobby.md).
-<a id="leave-lobby"></a> - [Open when reading Leave Lobby](lobbies/lobby-object-leave-lobby.md).
-<a id="link-channel-to-lobby"></a> - [Open when reading Link Channel to Lobby](lobbies/link-channel-to-lobby.md).
-<a id="json-params-5"></a> - [Open when reading JSON Params](lobbies/link-channel-to-lobby-parameters.md).
-<a id="unlink-channel-from-lobby"></a> - [Open when reading Unlink Channel from Lobby](lobbies/unlink-channel-from-lobby.md).
-<a id="send-lobby-message"></a> - [Open when reading Send Lobby Message](lobbies/send-lobby-message.md).
-<a id="json-params-6"></a> - [Open when reading JSON Params](lobbies/send-lobby-message-parameters.md).
-<a id="lobby-message-object"></a> - [Open when reading Lobby Message Object](lobbies/lobby-message-object.md).
-<a id="get-lobby-messages"></a> - [Open when reading Get Lobby Messages](lobbies/get-lobby-messages.md).
-<a id="query-params"></a> - [Open when reading Query Params](lobbies/lobby-object-query-params.md).
-<a id="update-lobby-message-moderation-metadata"></a> - [Open when reading Update Lobby Message Moderation Metadata](lobbies/update-lobby-message-moderation-metadata.md).
-<a id="json-params-7"></a> - [Open when reading JSON Params](lobbies/update-lobby-message-moderation-metadata-parameters.md).
-<a id="create-lobby-channel-invite-for-self"></a> - [Open when reading Create Lobby Channel Invite for Self](lobbies/create-lobby-channel-invite-for-self.md).
-<a id="create-lobby-channel-invite-for-user"></a> <a id="lobby-invite-object"></a> - [Open when reading Create Lobby Channel Invite for User](lobbies/create-lobby-channel-invite-for-user.md).
-Lobby Invite Object
-<a id="development-rate-limits"></a> - [Open when reading Development Rate Limits](lobbies/development-rate-limits.md).
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.
+- <a id="invite-lobby"></a> <a id="invite-object"></a> <a id="invite-object-1"></a> [Open when reading Invite Object](invites/invite-object.md).
+  - <a id="overview"></a> [Overview](invites/invite-object.md#source-overview)
+  - <a id="invite-structure"></a> [Invite Structure](invites/invite-object.md#source-invite-structure)
+  - <a id="invite-types"></a> [Invite Types](invites/invite-object.md#source-invite-types)
+  - <a id="invite-target-types"></a> [Invite Target Types](invites/invite-object.md#source-invite-target-types)
+  - <a id="guild-invite-flags"></a> [Guild Invite Flags](invites/invite-object.md#source-guild-invite-flags)
+- <a id="example-invite-object"></a> [Open when reading Example Invite Object](invites/example-invite-object.md).
+- <a id="invite-metadata-object"></a> [Open when reading Invite Metadata Object](invites/invite-metadata-object.md).
+  - <a id="invite-metadata-structure"></a> [Invite Metadata Structure](invites/invite-metadata-object.md#source-invite-metadata-structure)
+  - <a id="example-invite-metadata"></a> [Example Invite Metadata](invites/invite-metadata-object.md#source-example-invite-metadata)
+- <a id="invite-stage-instance-object"></a> [Open when reading Invite Stage Instance Object](invites/invite-stage-instance-object.md).
+  - <a id="invite-stage-instance-structure"></a> [Invite Stage Instance Structure](invites/invite-stage-instance-object.md#source-invite-stage-instance-structure)
+  - <a id="example-invite-stage-instance"></a> [Example Invite Stage Instance](invites/invite-stage-instance-object.md#source-example-invite-stage-instance)
+- <a id="get-invite"></a> [Open when reading Get Invite](invites/invite-object-get-invite.md).
+  - <a id="query-string-params"></a> [Query String Params](invites/invite-object-get-invite.md#source-query-string-params)
+- <a id="delete-invite"></a> [Open when reading Delete Invite](invites/invite-object-delete-invite.md).
+- <a id="get-target-users"></a> [Open when reading Get Target Users](invites/get-target-users.md).
+- <a id="update-target-users"></a> [Open when reading Update Target Users](invites/update-target-users.md).
+  - <a id="form-params"></a> [Form Params](invites/update-target-users.md#source-form-params)
+  - <a id="example-error-response"></a> [Example Error Response](invites/update-target-users.md#source-example-error-response)
+- <a id="get-target-users-job-status"></a> [Open when reading Get Target Users Job Status](invites/get-target-users-job-status.md).
+  - <a id="example-response"></a> [Example Response](invites/get-target-users-job-status.md#source-example-response)
+  - <a id="status-codes"></a> [Status Codes](invites/get-target-users-job-status.md#source-status-codes)
+- <a id="lobby-object"></a> <a id="lobby-object-1"></a> [Open when reading Lobby Object](lobbies/lobby-object.md).
+  - <a id="lobby-structure"></a> [Lobby Structure](lobbies/lobby-object.md#source-lobby-structure)
+- <a id="lobby-member-object"></a> [Open when reading Lobby Member Object](lobbies/lobby-member-object.md).
+  - <a id="lobby-member-structure"></a> [Lobby Member Structure](lobbies/lobby-member-object.md#source-lobby-member-structure)
+  - <a id="lobby-member-flags"></a> [Lobby Member Flags](lobbies/lobby-member-object.md#source-lobby-member-flags)
+  - <a id="example-lobby-object"></a> [Example Lobby Object](lobbies/lobby-member-object.md#source-example-lobby-object)
+- <a id="create-lobby"></a> [Open when reading Create Lobby](lobbies/lobby-object-create-lobby.md).
+- <a id="json-params"></a> [Open when checking the JSON params for creating a lobby](lobbies/create-lobby-parameters.md).
+- <a id="lobby-member-json-params"></a> [Open when reading Lobby Member JSON Params](lobbies/lobby-member-json-params.md).
+- <a id="create-or-join-lobby"></a> [Open when reading Create or Join Lobby](lobbies/create-or-join-lobby.md).
+- <a id="json-params-1"></a> [Open when checking the JSON params for creating or joining a lobby by its secret](lobbies/create-or-join-lobby-parameters.md).
+- <a id="get-lobby"></a> [Open when reading Get Lobby](lobbies/lobby-object-get-lobby.md).
+- <a id="modify-lobby"></a> [Open when reading Modify Lobby](lobbies/lobby-object-modify-lobby.md).
+- <a id="json-params-2"></a> [Open when checking the JSON params for modifying a lobby](lobbies/modify-lobby-parameters.md).
+- <a id="delete-lobby"></a> [Open when reading Delete Lobby](lobbies/lobby-object-delete-lobby.md).
+- <a id="add-a-member-to-a-lobby"></a> [Open when reading Add a Member to a Lobby](lobbies/add-a-member-to-a-lobby.md).
+- <a id="json-params-3"></a> [Open when checking the JSON params for adding a member to a lobby](lobbies/add-a-member-to-a-lobby-parameters.md).
+- <a id="bulk-update-lobby-members"></a> [Open when reading Bulk Update Lobby Members](lobbies/bulk-update-lobby-members.md).
+- <a id="json-params-4"></a> [Open when checking the member array for bulk updating lobby members, 1 to 25 members](lobbies/bulk-update-lobby-members-parameters.md).
+- <a id="remove-a-member-from-a-lobby"></a> [Open when reading Remove a Member from a Lobby](lobbies/remove-a-member-from-a-lobby.md).
+- <a id="leave-lobby"></a> [Open when reading Leave Lobby](lobbies/lobby-object-leave-lobby.md).
+- <a id="link-channel-to-lobby"></a> [Open when reading Link Channel to Lobby](lobbies/link-channel-to-lobby.md).
+- <a id="json-params-5"></a> [Open when checking the JSON params for linking a channel to a lobby](lobbies/link-channel-to-lobby-parameters.md).
+- <a id="unlink-channel-from-lobby"></a> [Open when reading Unlink Channel from Lobby](lobbies/unlink-channel-from-lobby.md).
+- <a id="send-lobby-message"></a> [Open when reading Send Lobby Message](lobbies/send-lobby-message.md).
+- <a id="json-params-6"></a> [Open when checking the JSON params for sending a lobby message](lobbies/send-lobby-message-parameters.md).
+- <a id="lobby-message-object"></a> [Open when reading Lobby Message Object](lobbies/lobby-message-object.md).
+- <a id="get-lobby-messages"></a> [Open when reading Get Lobby Messages](lobbies/get-lobby-messages.md).
+- <a id="query-params"></a> [Open when reading Query Params](lobbies/lobby-object-query-params.md).
+- <a id="update-lobby-message-moderation-metadata"></a> [Open when reading Update Lobby Message Moderation Metadata](lobbies/update-lobby-message-moderation-metadata.md).
+- <a id="json-params-7"></a> [Open when checking the moderation metadata key-value params for updating a lobby message](lobbies/update-lobby-message-moderation-metadata-parameters.md).
+- <a id="create-lobby-channel-invite-for-self"></a> [Open when reading Create Lobby Channel Invite for Self](lobbies/create-lobby-channel-invite-for-self.md).
+- <a id="create-lobby-channel-invite-for-user"></a> [Open when reading Create Lobby Channel Invite for User](lobbies/create-lobby-channel-invite-for-user.md).
+  - <a id="lobby-invite-object"></a> [Lobby Invite Object](lobbies/create-lobby-channel-invite-for-user.md#source-lobby-invite-object)
+- <a id="development-rate-limits"></a> [Open when reading Development Rate Limits](lobbies/development-rate-limits.md).

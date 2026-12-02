@@ -15,4 +15,3 @@
 - [Channels, messages and webhooks](topics-messaging.json) - Open when working with channels, messages and webhooks.
 - [Applications, users, invites and other resources](topics-resources.json) - Open when working with applications, users, invites and other resources.
 - [Dated developer changelog](topics-changelog.json) - Open when working with dated developer changelog.
-- [Reference Language Selection](languages.md) - Open when you need a language version of this skill's references other than English.

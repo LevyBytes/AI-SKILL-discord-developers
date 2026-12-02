@@ -10,6 +10,4 @@ Open when checking Discord API or SDK changes announced in 2017.
 - [2017-08-16: Breaking Change: Presence Activity Objects](2017-08-16-breaking-change-presence-activity-objects.md) - Open when checking Breaking Change: Presence Activity Objects announced on 2017-08-16.
 - [2017-08-03: Breaking Change: Default Channels](2017-08-03-breaking-change-default-channels.md) - Open when checking Breaking Change: Default Channels announced on 2017-08-03.
 - [2017-07-24: New Feature: Audit Logs](2017-07-24-new-feature-audit-logs.md) - Open when checking New Feature: Audit Logs announced on 2017-07-24.
-- [2017-07-19: Breaking Change: Version 6](2017-07-19-breaking-change-version-6.md) - Open when checking Breaking Change: Version 6 announced on 2017-07-19.
-
-[Reference Language Selection](../../languages.md) - Open when you need a reference language other than English.
+- [2017-07-19: Breaking Change: Version 6](2017-07-19-version-6-breaking-change.md) - Open when checking Breaking Change: Version 6 announced on 2017-07-19.

@@ -26,5 +26,3 @@ Open when checking Discord API or SDK changes announced in 2023.
 - [2023-02-08: Increase Auto Moderation Keyword Limits](2023-02-08-increase-auto-moderation-keyword-limits.md) - Open when checking Increase Auto Moderation Keyword Limits announced on 2023-02-08.
 - [2023-01-18: Guild Audit Log Events](2023-01-18-guild-audit-log-events.md) - Open when checking Guild Audit Log Events announced on 2023-01-18.
 - [2023-01-09: Thread Member Details and Pagination](2023-01-09-thread-member-details-and-pagination.md) - Open when checking Thread Member Details and Pagination announced on 2023-01-09.
-
-[Reference Language Selection](../../languages.md) - Open when you need a reference language other than English.

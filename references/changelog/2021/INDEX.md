@@ -16,5 +16,3 @@ Open when checking Discord API or SDK changes announced in 2021.
 - [2021-03-05: Changes to Slash Command Response Types and Flags](2021-03-05-changes-to-slash-command-response-types-and-flags.md) - Open when checking Changes to Slash Command Response Types and Flags announced on 2021-03-05.
 - [2021-02-09: Slash Commands in DMs](2021-02-09-slash-commands-in-dms.md) - Open when checking Slash Commands in DMs announced on 2021-02-09.
 - [2021-01-22: Change to Permission Checking when Creating Channels](2021-01-22-channel-creation-permission-checks.md) - Open when checking Change to Permission Checking when Creating Channels announced on 2021-01-22.
-
-[Reference Language Selection](../../languages.md) - Open when you need a reference language other than English.

@@ -1,0 +1,54 @@
+# Guild modification, channels, members, roles, bans and screening/incidents contracts
+
+Open when checking guild modification, channels, members, roles, bans and screening/incidents contracts.
+
+- <a id="guild-part-2"></a> [Open when reading Membership Screening Object](membership-screening-object.md).
+- [Open when reading Example Guild Onboarding](example-guild-onboarding.md).
+<a id="membership-screening-object"></a>
+- <a id="incidents-data-structure"></a> [Open when reading Incidents Data Structure](incidents-data-structure.md).
+  - <a id="incidents-data-object"></a> [Incidents Data Object](incidents-data-structure.md#source-incidents-data-object)
+  - <a id="example-incidents-data"></a> [Example Incidents Data](incidents-data-structure.md#source-example-incidents-data)
+- <a id="get-guild"></a> [Open when reading Get Guild](get-guild.md).
+  - <a id="query-string-params"></a> [Query String Params](get-guild.md#source-query-string-params)
+- <a id="example-response"></a> [Open when reading Example Response](get-guild-example-response.md).
+- <a id="get-guild-preview"></a> [Open when reading Get Guild Preview](get-guild-preview.md).
+- <a id="modify-guild"></a> [Open when reading Modify Guild](modify-guild.md).
+  - <a id="json-params"></a> [JSON Params](modify-guild.md#source-json-params)
+- <a id="get-guild-channels"></a> [Open when reading Get Guild Channels](get-guild-channels.md).
+- <a id="create-guild-channel"></a> [Open when reading Create Guild Channel](create-guild-channel.md).
+  - <a id="json-params-1"></a> [JSON Params](create-guild-channel.md#source-json-params-1)
+- <a id="modify-guild-channel-positions"></a> [Open when reading Modify Guild Channel Positions](modify-guild-channel-positions.md).
+  - <a id="json-params-2"></a> [JSON Params](modify-guild-channel-positions.md#source-json-params-2)
+- <a id="list-active-guild-threads"></a> [Open when reading List Active Guild Threads](list-active-guild-threads.md).
+  - <a id="response-body"></a> [Response Body](list-active-guild-threads.md#source-response-body)
+- <a id="get-guild-member"></a> [Open when reading Get Guild Member](get-guild-member.md).
+- <a id="list-guild-members"></a> [Open when reading List Guild Members](list-guild-members.md).
+  - <a id="query-string-params-1"></a> [Query String Params](list-guild-members.md#source-query-string-params-1)
+- <a id="search-guild-members"></a> [Open when reading Search Guild Members](search-guild-members.md).
+  - <a id="query-string-params-2"></a> [Query String Params](search-guild-members.md#source-query-string-params-2)
+- <a id="add-guild-member"></a> [Open when reading Add Guild Member](add-guild-member.md).
+  - <a id="json-params-3"></a> [JSON Params](add-guild-member.md#source-json-params-3)
+- <a id="modify-guild-member"></a> [Open when reading Modify Guild Member](modify-guild-member.md).
+  - <a id="json-params-4"></a> [JSON Params](modify-guild-member.md#source-json-params-4)
+- <a id="modify-current-member"></a> [Open when reading Modify Current Member](modify-current-member.md).
+  - <a id="json-params-5"></a> [JSON Params](modify-current-member.md#source-json-params-5)
+- <a id="modify-current-user-nick"></a> [Open when reading Modify Current User Nick](modify-current-user-nick.md).
+  - <a id="json-params-6"></a> [JSON Params](modify-current-user-nick.md#source-json-params-6)
+- <a id="add-guild-member-role"></a> [Open when reading Add Guild Member Role](add-guild-member-role.md).
+- <a id="remove-guild-member-role"></a> [Open when reading Remove Guild Member Role](remove-guild-member-role.md).
+- <a id="remove-guild-member"></a> [Open when reading Remove Guild Member](remove-guild-member.md).
+- <a id="get-guild-bans"></a> [Open when reading Get Guild Bans](get-guild-bans.md).
+  - <a id="query-string-params-3"></a> [Query String Params](get-guild-bans.md#source-query-string-params-3)
+- <a id="get-guild-ban"></a> [Open when reading Get Guild Ban](get-guild-ban.md).
+- <a id="create-guild-ban"></a> [Open when reading Create Guild Ban](create-guild-ban.md).
+  - <a id="json-params-7"></a> [JSON Params](create-guild-ban.md#source-json-params-7)
+- <a id="remove-guild-ban"></a> [Open when reading Remove Guild Ban](remove-guild-ban.md).
+- <a id="bulk-guild-ban"></a> [Open when reading Bulk Guild Ban](bulk-guild-ban.md).
+  - <a id="json-params-8"></a> [JSON Params](bulk-guild-ban.md#source-json-params-8)
+  - <a id="bulk-ban-response"></a> [Bulk Ban Response](bulk-guild-ban.md#source-bulk-ban-response)
+- <a id="get-guild-roles"></a> [Open when reading Get Guild Roles](get-guild-roles.md).
+- <a id="get-guild-role"></a> [Open when reading Get Guild Role](get-guild-role.md).
+- <a id="get-guild-role-member-counts"></a> [Open when reading Get Guild Role Member Counts](get-guild-role-member-counts.md).
+  - <a id="example-response-1"></a> [Example Response](get-guild-role-member-counts.md#source-example-response-1)
+- <a id="create-guild-role"></a> [Open when reading Create Guild Role](create-guild-role.md).
+- <a id="json-params-9"></a> [Open when reading JSON Params](create-guild-role-json-params.md).

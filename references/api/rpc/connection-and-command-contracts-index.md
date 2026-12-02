@@ -2,42 +2,67 @@
 
 Open when checking RPC IPC/WebSocket setup, authentication, commands and payload contracts.
 
-<a id="rpc-part-1"></a> <a id="rpc-over-ipc"></a> <a id="ipc-path"></a> - [Open when reading RPC over IPC](rpc-over-ipc.md).
-IPC Path
-<a id="connecting-to-ipc"></a> - [Open when reading Connecting to IPC](connecting-to-ipc.md).
-<a id="handshake-payload"></a> <a id="example-handshake"></a> <a id="opcodes"></a> - [Open when reading Handshake Payload](connecting-to-ipc-handshake-payload.md).
-Example Handshake; Opcodes
-<a id="connecting-to-websocket"></a> - [Open when reading Connecting to WebSocket](connecting-to-web-socket.md).
-<a id="rpc-server-ports"></a> <a id="rpc-versions"></a> - [Open when reading RPC Server Ports](rpc-server-ports.md).
-RPC Versions
-<a id="restrictions"></a> - [Open when reading Restrictions](restrictions.md).
-<a id="payloads"></a> <a id="payload-structure"></a> - [Open when reading Payload Structure](payloads-payload-structure.md).
-Payloads
-<a id="authenticating"></a> <a id="rpc-authorize-example"></a> <a id="rpc-authenticate-example"></a> - [Open when reading Authenticating](authenticating.md).
-RPC Authorize Example; RPC Authenticate Example
-<a id="commands-and-events"></a> <a id="rpc-commands"></a> <a id="rpc-events"></a> - [Open when reading Commands and Events](commands-and-events.md).
-RPC Commands; RPC Events
-<a id="authorize"></a> <a id="authorize-argument-structure"></a> <a id="authorize-response-structure"></a> <a id="example-authorize-command-payload"></a> <a id="example-authorize-response-payload"></a> - [Open when reading AUTHORIZE](commands-and-events-authorize.md).
-Authorize Argument Structure; Authorize Response Structure; Example Authorize Command Payload; Example Authorize Response Payload
-<a id="authenticate"></a> <a id="authenticate-argument-structure"></a> <a id="authenticate-response-structure"></a> <a id="oauth2-application-structure"></a> <a id="example-authenticate-command-payload"></a> <a id="example-authenticate-response-payload"></a> - [Open when reading AUTHENTICATE](commands-and-events-authenticate.md).
-Authenticate Argument Structure; Authenticate Response Structure; OAuth2 Application Structure; Example Authenticate Command Payload; Example Authenticate Response Payload
-<a id="get_guilds"></a> <a id="get-guilds-response-structure"></a> <a id="example-get-guilds-command-payload"></a> <a id="example-get-guilds-response-payload"></a> - [Open when reading GET_GUILDS](commands-and-events-get-guilds.md).
-Get Guilds Response Structure; Example Get Guilds Command Payload; Example Get Guilds Response Payload
-<a id="get_guild"></a> <a id="get-guild-argument-structure"></a> <a id="get-guild-response-structure"></a> <a id="example-get-guild-command-payload"></a> <a id="example-get-guild-response-payload"></a> - [Open when reading GET_GUILD](commands-and-events-get-guild.md).
-Get Guild Argument Structure; Get Guild Response Structure; Example Get Guild Command Payload; Example Get Guild Response Payload
-<a id="get_channel"></a> <a id="get-channel-argument-structure"></a> <a id="get-channel-response-structure"></a> <a id="example-get-channel-command-payload"></a> <a id="example-get-channel-response-payload"></a> - [Open when reading GET_CHANNEL](commands-and-events-get-channel.md).
-Get Channel Argument Structure; Get Channel Response Structure; Example Get Channel Command Payload; Example Get Channel Response Payload
-<a id="get_channels"></a> <a id="get-channels-argument-structure"></a> <a id="get-channels-response-structure"></a> <a id="example-get-channels-command-payload"></a> <a id="example-get-channels-response-payload"></a> - [Open when reading GET_CHANNELS](commands-and-events-get-channels.md).
-Get Channels Argument Structure; Get Channels Response Structure; Example Get Channels Command Payload; Example Get Channels Response Payload
-<a id="set_user_voice_settings"></a> <a id="set-user-voice-settings-argument-and-response-structure"></a> <a id="pan-object"></a> <a id="example-set-user-voice-settings-command-payload"></a> <a id="example-set-user-voice-settings-response-payload"></a> - [Open when reading SET_USER_VOICE_SETTINGS](set-user-voice-settings.md).
-Set User Voice Settings Argument and Response Structure; Pan Object; Example Set User Voice Settings Command Payload; Example Set User Voice Settings Response Payload
-<a id="select_voice_channel"></a> <a id="select-voice-channel-argument-structure"></a> <a id="example-select-voice-channel-command-payload"></a> <a id="example-select-voice-channel-response-payload"></a> - [Open when reading SELECT_VOICE_CHANNEL](select-voice-channel.md).
-Select Voice Channel Argument Structure; Example Select Voice Channel Command Payload; Example Select Voice Channel Response Payload
-<a id="get_selected_voice_channel"></a> - [Open when reading GET_SELECTED_VOICE_CHANNEL](get-selected-voice-channel.md).
-<a id="select_text_channel"></a> <a id="select-text-channel-argument-structure"></a> - [Open when reading SELECT_TEXT_CHANNEL](select-text-channel.md).
-Select Text Channel Argument Structure
-<a id="get_voice_settings"></a> <a id="get-voice-settings-response-structure"></a> <a id="voice-settings-input-object"></a> - [Open when reading Get Voice Settings Response Structure](get-voice-settings-response-structure.md).
-GET_VOICE_SETTINGS; Voice Settings Input Object
-<a id="voice-settings-output-object"></a> - [Open when reading Voice Settings Output Object](voice-settings-output-object.md).
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.
+- <a id="rpc-part-1"></a> <a id="rpc-over-ipc"></a> [Open when reading RPC over IPC](rpc-over-ipc.md).
+  - <a id="ipc-path"></a> [IPC Path](rpc-over-ipc.md#source-ipc-path)
+- <a id="connecting-to-ipc"></a> [Open when reading Connecting to IPC](connecting-to-ipc.md).
+- <a id="handshake-payload"></a> [Open when reading Handshake Payload](connecting-to-ipc-handshake-payload.md).
+  - <a id="example-handshake"></a> [Example Handshake](connecting-to-ipc-handshake-payload.md#source-example-handshake)
+  - <a id="opcodes"></a> [Opcodes](connecting-to-ipc-handshake-payload.md#source-opcodes)
+- <a id="connecting-to-websocket"></a> [Open when reading Connecting to WebSocket](connecting-to-web-socket.md).
+- <a id="rpc-server-ports"></a> [Open when reading RPC Server Ports](rpc-server-ports.md).
+  - <a id="rpc-versions"></a> [RPC Versions](rpc-server-ports.md#source-rpc-versions)
+- <a id="restrictions"></a> [Open when reading Restrictions](restrictions.md).
+- <a id="payload-structure"></a> [Open when reading Payload Structure](payloads-payload-structure.md).
+  - <a id="payloads"></a> [Payloads](payloads-payload-structure.md#source-payloads)
+- <a id="authenticating"></a> [Open when reading Authenticating](authenticating.md).
+  - <a id="rpc-authorize-example"></a> [RPC Authorize Example](authenticating.md#source-rpc-authorize-example)
+  - <a id="rpc-authenticate-example"></a> [RPC Authenticate Example](authenticating.md#source-rpc-authenticate-example)
+- <a id="commands-and-events"></a> [Open when reading Commands and Events](commands-and-events.md).
+  - <a id="rpc-commands"></a> [RPC Commands](commands-and-events.md#source-rpc-commands)
+  - <a id="rpc-events"></a> [RPC Events](commands-and-events.md#source-rpc-events)
+- <a id="authorize"></a> [Open when reading AUTHORIZE](commands-and-events-authorize.md).
+  - <a id="authorize-argument-structure"></a> [Authorize Argument Structure](commands-and-events-authorize.md#source-authorize-argument-structure)
+  - <a id="authorize-response-structure"></a> [Authorize Response Structure](commands-and-events-authorize.md#source-authorize-response-structure)
+  - <a id="example-authorize-command-payload"></a> [Example Authorize Command Payload](commands-and-events-authorize.md#source-example-authorize-command-payload)
+  - <a id="example-authorize-response-payload"></a> [Example Authorize Response Payload](commands-and-events-authorize.md#source-example-authorize-response-payload)
+- <a id="authenticate"></a> [Open when reading AUTHENTICATE](commands-and-events-authenticate.md).
+  - <a id="authenticate-argument-structure"></a> [Authenticate Argument Structure](commands-and-events-authenticate.md#source-authenticate-argument-structure)
+  - <a id="authenticate-response-structure"></a> [Authenticate Response Structure](commands-and-events-authenticate.md#source-authenticate-response-structure)
+  - <a id="oauth2-application-structure"></a> [OAuth2 Application Structure](commands-and-events-authenticate.md#source-oauth2-application-structure)
+  - <a id="example-authenticate-command-payload"></a> [Example Authenticate Command Payload](commands-and-events-authenticate.md#source-example-authenticate-command-payload)
+  - <a id="example-authenticate-response-payload"></a> [Example Authenticate Response Payload](commands-and-events-authenticate.md#source-example-authenticate-response-payload)
+- <a id="get_guilds"></a> [Open when reading GET_GUILDS](commands-and-events-get-guilds.md).
+  - <a id="get-guilds-response-structure"></a> [Get Guilds Response Structure](commands-and-events-get-guilds.md#source-get-guilds-response-structure)
+  - <a id="example-get-guilds-command-payload"></a> [Example Get Guilds Command Payload](commands-and-events-get-guilds.md#source-example-get-guilds-command-payload)
+  - <a id="example-get-guilds-response-payload"></a> [Example Get Guilds Response Payload](commands-and-events-get-guilds.md#source-example-get-guilds-response-payload)
+- <a id="get_guild"></a> [Open when reading GET_GUILD](commands-and-events-get-guild.md).
+  - <a id="get-guild-argument-structure"></a> [Get Guild Argument Structure](commands-and-events-get-guild.md#source-get-guild-argument-structure)
+  - <a id="get-guild-response-structure"></a> [Get Guild Response Structure](commands-and-events-get-guild.md#source-get-guild-response-structure)
+  - <a id="example-get-guild-command-payload"></a> [Example Get Guild Command Payload](commands-and-events-get-guild.md#source-example-get-guild-command-payload)
+  - <a id="example-get-guild-response-payload"></a> [Example Get Guild Response Payload](commands-and-events-get-guild.md#source-example-get-guild-response-payload)
+- <a id="get_channel"></a> [Open when reading GET_CHANNEL](commands-and-events-get-channel.md).
+  - <a id="get-channel-argument-structure"></a> [Get Channel Argument Structure](commands-and-events-get-channel.md#source-get-channel-argument-structure)
+  - <a id="get-channel-response-structure"></a> [Get Channel Response Structure](commands-and-events-get-channel.md#source-get-channel-response-structure)
+  - <a id="example-get-channel-command-payload"></a> [Example Get Channel Command Payload](commands-and-events-get-channel.md#source-example-get-channel-command-payload)
+  - <a id="example-get-channel-response-payload"></a> [Example Get Channel Response Payload](commands-and-events-get-channel.md#source-example-get-channel-response-payload)
+- <a id="get_channels"></a> [Open when reading GET_CHANNELS](commands-and-events-get-channels.md).
+  - <a id="get-channels-argument-structure"></a> [Get Channels Argument Structure](commands-and-events-get-channels.md#source-get-channels-argument-structure)
+  - <a id="get-channels-response-structure"></a> [Get Channels Response Structure](commands-and-events-get-channels.md#source-get-channels-response-structure)
+  - <a id="example-get-channels-command-payload"></a> [Example Get Channels Command Payload](commands-and-events-get-channels.md#source-example-get-channels-command-payload)
+  - <a id="example-get-channels-response-payload"></a> [Example Get Channels Response Payload](commands-and-events-get-channels.md#source-example-get-channels-response-payload)
+- <a id="set_user_voice_settings"></a> [Open when reading SET_USER_VOICE_SETTINGS](set-user-voice-settings.md).
+  - <a id="set-user-voice-settings-argument-and-response-structure"></a> [Set User Voice Settings Argument and Response Structure](set-user-voice-settings.md#source-set-user-voice-settings-argument-and-response-structure)
+  - <a id="pan-object"></a> [Pan Object](set-user-voice-settings.md#source-pan-object)
+  - <a id="example-set-user-voice-settings-command-payload"></a> [Example Set User Voice Settings Command Payload](set-user-voice-settings.md#source-example-set-user-voice-settings-command-payload)
+  - <a id="example-set-user-voice-settings-response-payload"></a> [Example Set User Voice Settings Response Payload](set-user-voice-settings.md#source-example-set-user-voice-settings-response-payload)
+- <a id="select_voice_channel"></a> [Open when reading SELECT_VOICE_CHANNEL](select-voice-channel.md).
+  - <a id="select-voice-channel-argument-structure"></a> [Select Voice Channel Argument Structure](select-voice-channel.md#source-select-voice-channel-argument-structure)
+  - <a id="example-select-voice-channel-command-payload"></a> [Example Select Voice Channel Command Payload](select-voice-channel.md#source-example-select-voice-channel-command-payload)
+  - <a id="example-select-voice-channel-response-payload"></a> [Example Select Voice Channel Response Payload](select-voice-channel.md#source-example-select-voice-channel-response-payload)
+- <a id="get_selected_voice_channel"></a> [Open when reading GET_SELECTED_VOICE_CHANNEL](get-selected-voice-channel.md).
+- <a id="select_text_channel"></a> [Open when reading SELECT_TEXT_CHANNEL](select-text-channel.md).
+  - <a id="select-text-channel-argument-structure"></a> [Select Text Channel Argument Structure](select-text-channel.md#source-select-text-channel-argument-structure)
+- <a id="get-voice-settings-response-structure"></a> [Open when reading Get Voice Settings Response Structure](get-voice-settings-response-structure.md).
+  - <a id="get_voice_settings"></a> [GET_VOICE_SETTINGS](get-voice-settings-response-structure.md#source-get_voice_settings)
+  - <a id="voice-settings-input-object"></a> [Voice Settings Input Object](get-voice-settings-response-structure.md#source-voice-settings-input-object)
+- <a id="voice-settings-output-object"></a> [Open when reading Voice Settings Output Object](voice-settings-output-object.md).

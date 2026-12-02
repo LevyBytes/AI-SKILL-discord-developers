@@ -11,5 +11,3 @@ Open when checking Discord API or SDK changes announced in 2018.
 - [2018-01-30: Enhancement: Get Guild Emoji Endpoint](2018-01-30-enhancement-get-guild-emoji-endpoint.md) - Open when checking Enhancement: Get Guild Emoji Endpoint announced on 2018-01-30.
 - [2018-01-23: Deprecation: Accept Invite Endpoint](2018-01-23-deprecation-accept-invite-endpoint.md) - Open when checking Deprecation: Accept Invite Endpoint announced on 2018-01-23.
 - [2018-01-03: Semi-Breaking Change: Very Large Bot Sharding](2018-01-03-semi-breaking-change-very-large-bot-sharding.md) - Open when checking Semi-Breaking Change: Very Large Bot Sharding announced on 2018-01-03.
-
-[Reference Language Selection](../../languages.md) - Open when you need a reference language other than English.

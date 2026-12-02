@@ -13,7 +13,6 @@
     {"topic": "RPC command/event payload continuations and dispatch schemas", "file": "references/api/rpc/voice-settings-and-dispatch-events-index.md", "summary": "Open when looking up RPC command/event payload continuations and dispatch schemas.", "keywords": ["Discord developers"]},
     {"topic": "RPC relationship/event continuations and associated payload schemas", "file": "references/api/rpc/relationship-and-entitlement-events-index.md", "summary": "Open when looking up RPC relationship/event continuations and associated payload schemas.", "keywords": ["Discord developers"]},
     {"topic": "Certified-device connection, UUID and HTTP/WebSocket models", "file": "references/api/certified-devices/certified-devices-index.md", "summary": "Open when looking up certified-device connection, UUID and HTTP/WebSocket models.", "keywords": ["Discord developers"]},
-    {"topic": "Developer teams, app ownership/transfers, member roles and team models", "file": "references/applications/teams/teams-index.md", "summary": "Open when looking up developer teams, app ownership/transfers, member roles and team models.", "keywords": ["Discord developers"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": ["reference language", "translated references", "language selection"]}
+    {"topic": "Developer teams, app ownership/transfers, member roles and team models", "file": "references/applications/teams/teams-index.md", "summary": "Open when looking up developer teams, app ownership/transfers, member roles and team models.", "keywords": ["Discord developers"]}
   ]
 }

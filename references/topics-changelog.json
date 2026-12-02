@@ -60,12 +60,6 @@
       "file": "references/changelog/2017/INDEX.md",
       "summary": "Open when checking Discord API or SDK changes announced in 2017.",
       "keywords": ["Discord changes", "2017"]
-    },
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]
     }
   ]
 }

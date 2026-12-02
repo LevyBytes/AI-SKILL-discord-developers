@@ -37,5 +37,3 @@ Open when checking Discord API or SDK changes announced in 2024.
 - [2024-03-18: Discord Activities: Developer Preview of the Embedded App SDK](2024-03-18-embedded-app-sdk-preview.md) - Open when checking Discord Activities: Developer Preview of the Embedded App SDK announced on 2024-03-18.
 - [2024-03-15: Guild Prune Requiring `MANAGE_GUILD`](2024-03-15-guild-prune-manage-guild-permission.md) - Open when checking Guild Prune Requiring `MANAGE_GUILD announced on 2024-03-15.
 - [2024-02-12: Enforced Nonces on Create Message Endpoint](2024-02-12-enforced-nonces-on-create-message-endpoint.md) - Open when checking Enforced Nonces on Create Message Endpoint announced on 2024-02-12.
-
-[Reference Language Selection](../../languages.md) - Open when you need a reference language other than English.

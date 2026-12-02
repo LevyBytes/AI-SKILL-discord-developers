@@ -15,7 +15,6 @@
     {"topic": "Guilds, moderation and scheduled events", "file": "references/topics-guilds.json", "summary": "Open when working with guilds, moderation and scheduled events.", "keywords": ["Discord developers"]},
     {"topic": "Channels, messages and webhooks", "file": "references/topics-messaging.json", "summary": "Open when working with channels, messages and webhooks.", "keywords": ["Discord developers"]},
     {"topic": "Applications, users, invites and other resources", "file": "references/topics-resources.json", "summary": "Open when working with applications, users, invites and other resources.", "keywords": ["Discord developers"]},
-    {"topic": "Dated developer changelog", "file": "references/topics-changelog.json", "summary": "Open when working with dated developer changelog.", "keywords": ["Discord developers"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": ["reference language", "translated references", "language selection"]}
+    {"topic": "Dated developer changelog", "file": "references/topics-changelog.json", "summary": "Open when working with dated developer changelog.", "keywords": ["Discord developers"]}
   ]
 }

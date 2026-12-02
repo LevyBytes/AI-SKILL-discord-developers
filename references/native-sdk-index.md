@@ -10,4 +10,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-native-sdk.j
 - Open when looking up complete Unity friends-count and Rich Presence manager implementations. [Complete Unity friends-count and Rich Presence manager implementations](social-sdk/unity/unity-relationships-and-presence-index.md).
 - Open when looking up Unreal Social SDK project setup, character integration and authentication. [Unreal Social SDK project setup, character integration and authentication](social-sdk/unreal/unreal-setup-and-authentication-index.md).
 - Open when looking up complete Unreal character implementation/header and integration continuation. [Complete Unreal character implementation/header and integration continuation](social-sdk/unreal/unreal-complete-character-index.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

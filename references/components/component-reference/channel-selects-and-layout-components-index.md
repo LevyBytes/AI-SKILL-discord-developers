@@ -1,0 +1,42 @@
+# Section, Text Display, Thumbnail, Media Gallery, File, Separator, Container, Label and File Upload components
+
+Open when checking Section, Text Display, Thumbnail, Media Gallery, File, Separator, Container, Label and File Upload components.
+
+- <a id="reference-part-3"></a> [Open when checking a Channel Select message component interaction and modal request](channel-select-message-response-modal-request.md).
+- [Open when checking a modal submit payload with a Channel Select](channel-select-modal-response.md).
+- <a id="section"></a> [Open when reading Section](section.md).
+  - <a id="section-structure"></a> [Section Structure](section.md#source-section-structure)
+  - <a id="section-child-components"></a> [Section Child Components](section.md#source-section-child-components)
+  - <a id="section-accessory-components"></a> [Section Accessory Components](section.md#source-section-accessory-components)
+  - <a id="examples"></a> [Examples](section.md#source-examples)
+- <a id="text-display"></a> [Open when reading Text Display](text-display.md).
+  - <a id="text-display-structure"></a> [Text Display Structure](text-display.md#source-text-display-structure)
+  - <a id="text-display-interaction-response-structure"></a> [Text Display Interaction Response Structure](text-display.md#source-text-display-interaction-response-structure)
+- <a id="examples-1"></a> [Open when checking a message payload with a Text Display component](text-display-examples.md).
+- <a id="thumbnail"></a> [Open when reading Thumbnail](thumbnail.md).
+  - <a id="thumbnail-structure"></a> [Thumbnail Structure](thumbnail.md#source-thumbnail-structure)
+  - <a id="examples-2"></a> [Examples](thumbnail.md#source-examples-2)
+- <a id="media-gallery"></a> [Open when reading Media Gallery](media-gallery.md).
+  - <a id="media-gallery-structure"></a> [Media Gallery Structure](media-gallery.md#source-media-gallery-structure)
+  - <a id="media-gallery-item-structure"></a> [Media Gallery Item Structure](media-gallery.md#source-media-gallery-item-structure)
+  - <a id="examples-3"></a> [Examples](media-gallery.md#source-examples-3)
+- <a id="file"></a> [Open when reading File](file.md).
+  - <a id="file-structure"></a> [File Structure](file.md#source-file-structure)
+  - <a id="examples-4"></a> [Examples](file.md#source-examples-4)
+- <a id="separator"></a> [Open when reading Separator](separator.md).
+  - <a id="separator-structure"></a> [Separator Structure](separator.md#source-separator-structure)
+  - <a id="examples-5"></a> [Examples](separator.md#source-examples-5)
+- <a id="container"></a> [Open when reading Container](container.md).
+  - <a id="container-structure"></a> [Container Structure](container.md#source-container-structure)
+  - <a id="container-child-components"></a> [Container Child Components](container.md#source-container-child-components)
+- <a id="examples-6"></a> [Open when checking a message payload with a Container of text, image and buttons](container-examples.md).
+- <a id="label"></a> [Open when reading Label](label.md).
+  - <a id="label-structure"></a> [Label Structure](label.md#source-label-structure)
+  - <a id="label-child-components"></a> [Label Child Components](label.md#source-label-child-components)
+  - <a id="label-interaction-response-structure"></a> [Label Interaction Response Structure](label.md#source-label-interaction-response-structure)
+  - <a id="label-interaction-response-child-components"></a> [Label Interaction Response Child Components](label.md#source-label-interaction-response-child-components)
+- <a id="examples-7"></a> [Open when checking a modal payload with a Label wrapping a Text Input](label-examples.md).
+- <a id="file-upload"></a> [Open when reading File Upload](file-upload.md).
+  - <a id="file-upload-structure"></a> [File Upload Structure](file-upload.md#source-file-upload-structure)
+  - <a id="file-upload-interaction-response-structure"></a> [File Upload Interaction Response Structure](file-upload.md#source-file-upload-interaction-response-structure)
+  - <a id="examples-8"></a> [Examples](file-upload.md#source-examples-8)

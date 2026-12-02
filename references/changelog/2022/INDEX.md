@@ -30,5 +30,3 @@ Open when checking Discord API or SDK changes announced in 2022.
 - [2022-03-31: Guild Bans Pagination](2022-03-31-guild-bans-pagination.md) - Open when checking Guild Bans Pagination announced on 2022-03-31.
 - [2022-02-14: API v10](2022-02-14-api-v10.md) - Open when checking API v10 announced on 2022-02-14.
 - [2022-02-08: Interaction Modals and Application Command Attachment Option Type](2022-02-08-modals-and-attachment-options.md) - Open when checking Interaction Modals and Application Command Attachment Option Type announced on 2022-02-08.
-
-[Reference Language Selection](../../languages.md) - Open when you need a reference language other than English.

@@ -15,5 +15,3 @@ Open when checking Discord API or SDK changes announced in 2020.
 - [2020-03-02: New Invite Events and Reactions Endpoint](2020-03-02-new-invite-events-and-reactions-endpoint.md) - Open when checking New Invite Events and Reactions Endpoint announced on 2020-03-02.
 - [2020-02-26: Rich Presence Spectate Approval](2020-02-26-rich-presence-spectate-approval.md) - Open when checking Rich Presence Spectate Approval announced on 2020-02-26.
 - [2020-02-14: Gateway Intents](2020-02-14-gateway-intents.md) - Open when checking Gateway Intents announced on 2020-02-14.
-
-[Reference Language Selection](../../languages.md) - Open when you need a reference language other than English.

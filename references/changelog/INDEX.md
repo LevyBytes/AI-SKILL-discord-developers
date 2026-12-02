@@ -12,5 +12,3 @@ Open when checking dated Discord API or SDK changes, deprecations or migrations.
 - [2019 changes](2019/INDEX.md) - Open when checking changes announced in 2019.
 - [2018 changes](2018/INDEX.md) - Open when checking changes announced in 2018.
 - [2017 changes](2017/INDEX.md) - Open when checking changes announced in 2017.
-
-[Reference Language Selection](../languages.md) - Open when you need a reference language other than English.

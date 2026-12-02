@@ -6,6 +6,4 @@ Open when checking Embedded App SDK setup, methods, commands, authentication, Ac
 - [Open when reading Supported Platforms](share-link-supported-platforms.md).
 - [Open when reading Required Scopes](share-link-required-scopes.md).
 - [Open when reading Usage](share-link-usage.md).
-Signature
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.
+  - [Signature](share-link-usage.md#signature)

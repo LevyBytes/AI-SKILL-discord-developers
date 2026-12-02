@@ -6,6 +6,4 @@ Open when checking Embedded App SDK setup, methods, commands, authentication, Ac
 - [Open when reading Supported Platforms](connected-participants-supported-platforms.md).
 - [Open when reading Required Scopes](get-activity-instance-connected-participants-required-scopes.md).
 - [Open when reading Usage](get-activity-instance-connected-participants-usage.md).
-Signature
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.
+  - [Signature](get-activity-instance-connected-participants-usage.md#signature)

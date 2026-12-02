@@ -24,11 +24,8 @@ metadata:
 - [Applications, users, invites and other resources](references/topics-resources.json) - Open when working with applications, users, invites and other resources.
 - [Dated developer changelog](references/topics-changelog.json) - Open when working with dated developer changelog.
 - [Complete topic catalog](references/topics.json) - Open when locating a Discord API or SDK subject across categories.
+- [Reference index](references/INDEX.md) - Open when choosing a Discord reference area by category.
 - [API contract checks](references/api/reading-contracts.md) - Open when checking authorization, delivery mode or version-specific API conditions.
-
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
 
 # Context For Open Source
 

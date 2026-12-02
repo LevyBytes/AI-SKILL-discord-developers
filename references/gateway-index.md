@@ -15,4 +15,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-gateway.json
 - Open when looking up webhook event subscription, verification, delivery and event payload contracts. [Webhook event subscription, verification, delivery and event payload contracts](gateway/webhook-events/webhook-events-index.md).
 - Open when looking up voice Gateway setup, heartbeats, UDP, DAVE end-to-end encryption and protocol transitions. [Voice Gateway setup, heartbeats, UDP, DAVE end-to-end encryption and protocol transitions](gateway/voice/voice-handshake-and-encryption-index.md).
 - Open when looking up voice transport encryption, audio sending, speaking, interpolation, resume and IP discovery. [Voice transport encryption, audio sending, speaking, interpolation, resume and IP discovery](gateway/voice/voice-transport-and-interpolation-index.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

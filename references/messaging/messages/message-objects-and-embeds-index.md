@@ -2,30 +2,42 @@
 
 Open when checking message, interaction metadata, references/snapshots, reactions and embed schemas.
 
-<a id="message-part-1"></a> <a id="message-object"></a> <a id="message-structure"></a> - [Open when reading Message Object](message-object.md).
-Message Structure
-<a id="message-types"></a> <a id="message-activity-structure"></a> <a id="message-activity-types"></a> <a id="message-flags"></a> - [Open when reading Message Types](message-object-message-types.md).
-Message Activity Structure; Message Activity Types; Message Flags
-<a id="example-message"></a> - [Open when reading Example Message](message-object-example-message.md).
-<a id="example-crossposted-message"></a> - [Open when reading Example Crossposted Message](example-crossposted-message.md).
-<a id="message-interaction-metadata-object"></a> <a id="application-command-interaction-metadata-structure"></a> <a id="message-component-interaction-metadata-structure"></a> <a id="modal-submit-interaction-metadata-structure"></a> - [Open when reading Message Interaction Metadata Object](message-interaction-metadata-object.md).
-Application Command Interaction Metadata Structure; Message Component Interaction Metadata Structure; Modal Submit Interaction Metadata Structure
-<a id="message-call-object"></a> <a id="message-call-object-structure"></a> - [Open when reading Message Call Object](message-call-object.md).
-Message Call Object Structure
-<a id="message-reference-object"></a> <a id="message-reference-structure"></a> - [Open when reading Message Reference Structure](message-reference-structure.md).
-Message Reference Object
-<a id="message-reference-types"></a> - [Open when reading Message Reference Types](message-reference-types.md).
-<a id="message-reference-content-attribution"></a> <a id="crosspost-messages"></a> <a id="channel-follow-add-messages"></a> <a id="pin-messages"></a> <a id="forwards"></a> <a id="replies"></a> <a id="thread-created-messages"></a> <a id="thread-starter-messages"></a> <a id="poll-result-messages"></a> <a id="context-menu-command-messages"></a> - [Open when reading Message Reference Content Attribution](message-reference-content-attribution.md).
-Crosspost messages; Channel Follow Add messages; Pin messages; Forwards; Replies; Thread Created messages; Thread starter messages; Poll result messages; Context Menu Command messages
-<a id="voice-messages"></a> - [Open when reading Voice Messages](message-reference-object-voice-messages.md).
-<a id="message-snapshot-object"></a> <a id="message-snapshot-structure"></a> - [Open when reading Message Snapshot Structure](message-snapshot-structure.md).
-Message Snapshot Object
-<a id="reaction-object"></a> <a id="reaction-structure"></a> - [Open when reading Reaction Structure](reaction-object-reaction-structure.md).
-Reaction Object
-<a id="reaction-count-details-object"></a> <a id="reaction-count-details-structure"></a> - [Open when reading Reaction Count Details Object](reaction-count-details-object.md).
-Reaction Count Details Structure
-<a id="embed-object"></a> <a id="embed-structure"></a> <a id="embed-types"></a> <a id="embed-flags"></a> - [Open when reading Embed Structure](embed-object-embed-structure.md).
-Embed Object; Embed Types; Embed Flags
-<a id="embed-video-structure"></a> - [Open when reading Embed Video Structure](embed-video-structure.md).
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.
+- <a id="message-part-1"></a> <a id="message-object"></a> [Open when reading Message Object](message-object.md).
+  - <a id="message-structure"></a> [Message Structure](message-object.md#source-message-structure)
+- <a id="message-types"></a> [Open when reading Message Types](message-object-message-types.md).
+  - <a id="message-activity-structure"></a> [Message Activity Structure](message-object-message-types.md#source-message-activity-structure)
+  - <a id="message-activity-types"></a> [Message Activity Types](message-object-message-types.md#source-message-activity-types)
+  - <a id="message-flags"></a> [Message Flags](message-object-message-types.md#source-message-flags)
+- <a id="example-message"></a> [Open when reading Example Message](message-object-example-message.md).
+- <a id="example-crossposted-message"></a> [Open when reading Example Crossposted Message](example-crossposted-message.md).
+- <a id="message-interaction-metadata-object"></a> [Open when reading Message Interaction Metadata Object](message-interaction-metadata-object.md).
+  - <a id="application-command-interaction-metadata-structure"></a> [Application Command Interaction Metadata Structure](message-interaction-metadata-object.md#source-application-command-interaction-metadata-structure)
+  - <a id="message-component-interaction-metadata-structure"></a> [Message Component Interaction Metadata Structure](message-interaction-metadata-object.md#source-message-component-interaction-metadata-structure)
+  - <a id="modal-submit-interaction-metadata-structure"></a> [Modal Submit Interaction Metadata Structure](message-interaction-metadata-object.md#source-modal-submit-interaction-metadata-structure)
+- <a id="message-call-object"></a> [Open when reading Message Call Object](message-call-object.md).
+  - <a id="message-call-object-structure"></a> [Message Call Object Structure](message-call-object.md#source-message-call-object-structure)
+- <a id="message-reference-structure"></a> [Open when reading Message Reference Structure](message-reference-structure.md).
+  - <a id="message-reference-object"></a> [Message Reference Object](message-reference-structure.md#source-message-reference-object)
+- <a id="message-reference-types"></a> [Open when reading Message Reference Types](message-reference-types.md).
+- <a id="message-reference-content-attribution"></a> [Open when reading Message Reference Content Attribution](message-reference-content-attribution.md).
+  - <a id="crosspost-messages"></a> [Crosspost messages](message-reference-content-attribution.md#source-crosspost-messages)
+  - <a id="channel-follow-add-messages"></a> [Channel Follow Add messages](message-reference-content-attribution.md#source-channel-follow-add-messages)
+  - <a id="pin-messages"></a> [Pin messages](message-reference-content-attribution.md#source-pin-messages)
+  - <a id="forwards"></a> [Forwards](message-reference-content-attribution.md#source-forwards)
+  - <a id="replies"></a> [Replies](message-reference-content-attribution.md#source-replies)
+  - <a id="thread-created-messages"></a> [Thread Created messages](message-reference-content-attribution.md#source-thread-created-messages)
+  - <a id="thread-starter-messages"></a> [Thread starter messages](message-reference-content-attribution.md#source-thread-starter-messages)
+  - <a id="poll-result-messages"></a> [Poll result messages](message-reference-content-attribution.md#source-poll-result-messages)
+  - <a id="context-menu-command-messages"></a> [Context Menu Command messages](message-reference-content-attribution.md#source-context-menu-command-messages)
+- <a id="voice-messages"></a> [Open when reading Voice Messages](message-reference-object-voice-messages.md).
+- <a id="message-snapshot-structure"></a> [Open when reading Message Snapshot Structure](message-snapshot-structure.md).
+  - <a id="message-snapshot-object"></a> [Message Snapshot Object](message-snapshot-structure.md#source-message-snapshot-object)
+- <a id="reaction-structure"></a> [Open when reading Reaction Structure](reaction-object-reaction-structure.md).
+  - <a id="reaction-object"></a> [Reaction Object](reaction-object-reaction-structure.md#source-reaction-object)
+- <a id="reaction-count-details-object"></a> [Open when reading Reaction Count Details Object](reaction-count-details-object.md).
+  - <a id="reaction-count-details-structure"></a> [Reaction Count Details Structure](reaction-count-details-object.md#source-reaction-count-details-structure)
+- <a id="embed-structure"></a> [Open when reading Embed Structure](embed-object-embed-structure.md).
+  - <a id="embed-object"></a> [Embed Object](embed-object-embed-structure.md#source-embed-object)
+  - <a id="embed-types"></a> [Embed Types](embed-object-embed-structure.md#source-embed-types)
+  - <a id="embed-flags"></a> [Embed Flags](embed-object-embed-structure.md#source-embed-flags)
+- <a id="embed-video-structure"></a> [Open when reading Embed Video Structure](embed-video-structure.md).

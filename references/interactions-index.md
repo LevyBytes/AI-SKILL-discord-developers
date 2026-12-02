@@ -10,4 +10,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-interactions
 - Open when looking up remaining application-command endpoint parameters, permissions and responses. [Remaining application-command endpoint parameters, permissions and responses](interactions/commands/command-endpoints-and-permissions-index.md).
 - Open when looking up interaction objects, receiving/validating interactions and response callback types. [Interaction objects, receiving/validating interactions and response callback types](interactions/responses/interaction-objects-and-responses-index.md).
 - Open when looking up interaction response/follow-up endpoint parameters and editing/deleting responses. [Interaction response/follow-up endpoint parameters and editing/deleting responses](interactions/responses/followup-message-endpoints-index.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

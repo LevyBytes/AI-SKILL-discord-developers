@@ -2,50 +2,58 @@
 
 Open when checking Gateway payloads, send events, receive events and initial dispatch contracts.
 
-<a id="gateway-events-part-1"></a> - [Open when reading gateway-events](gateway-events.md).
-<a id="event-names"></a> - [Open when reading Event Names](event-names.md).
-<a id="payload-structure"></a> <a id="example-gateway-event-payload"></a> - [Open when reading Payload Structure](payload-structure.md).
-Example Gateway Event Payload
-<a id="send-events"></a> - [Open when reading Send Events](send-events.md).
-<a id="identify"></a> <a id="identify-structure"></a> <a id="identify-connection-properties"></a> <a id="example-identify"></a> - [Open when reading Identify](send-events-identify.md).
-Identify Structure; Identify Connection Properties; Example Identify
-<a id="resume"></a> <a id="resume-structure"></a> <a id="example-resume"></a> - [Open when reading Resume](send-events-resume.md).
-Resume Structure; Example Resume
-<a id="heartbeat"></a> <a id="example-heartbeat"></a> - [Open when reading Heartbeat](send-events-heartbeat.md).
-Example Heartbeat
-<a id="request-guild-members"></a> <a id="request-guild-members-structure"></a> <a id="example-request-guild-members"></a> - [Open when reading Request Guild Members](request-guild-members.md).
-Request Guild Members Structure; Example Request Guild Members
-<a id="request-soundboard-sounds"></a> <a id="request-soundboard-sounds-structure"></a> <a id="example-request-soundboard-sounds"></a> - [Open when reading Request Soundboard Sounds](request-soundboard-sounds.md).
-Request Soundboard Sounds Structure; Example Request Soundboard Sounds
-<a id="request-channel-info"></a> <a id="request-channel-info-structure"></a> <a id="example-request-channel-info"></a> - [Open when reading Request Channel Info](request-channel-info.md).
-Request Channel Info Structure; Example Request Channel Info
-<a id="update-voice-state"></a> <a id="gateway-voice-state-update-structure"></a> <a id="example-gateway-voice-state-update"></a> - [Open when reading Update Voice State](update-voice-state.md).
-Gateway Voice State Update Structure; Example Gateway Voice State Update
-<a id="update-presence"></a> <a id="gateway-presence-update-structure"></a> <a id="status-types"></a> <a id="example-gateway-presence-update"></a> - [Open when reading Update Presence](request-channel-info-update-presence.md).
-Gateway Presence Update Structure; Status Types; Example Gateway Presence Update
-<a id="receive-events"></a> - [Open when reading Receive Events](receive-events.md).
-<a id="hello"></a> <a id="hello-structure"></a> <a id="example-hello"></a> - [Open when reading Hello](receive-events-hello.md).
-Hello Structure; Example Hello
-<a id="ready"></a> <a id="ready-event-fields"></a> - [Open when reading Ready](receive-events-ready.md).
-Ready Event Fields
-<a id="resumed"></a> - [Open when reading Resumed](receive-events-resumed.md).
-<a id="reconnect"></a> <a id="example-gateway-reconnect"></a> - [Open when reading Reconnect](receive-events-reconnect.md).
-Example Gateway Reconnect
-<a id="invalid-session"></a> <a id="example-gateway-invalid-session"></a> - [Open when reading Invalid Session](receive-events-invalid-session.md).
-Example Gateway Invalid Session
-<a id="application-commands"></a> <a id="application-command-permissions-update"></a> - [Open when reading Application Command Permissions Update](application-command-permissions-update.md).
-Application Commands
-<a id="auto-moderation"></a> - [Open when reading Auto Moderation](auto-moderation.md).
-<a id="auto-moderation-rule-create"></a> - [Open when reading Auto Moderation Rule Create](auto-moderation-rule-create.md).
-<a id="auto-moderation-rule-update"></a> - [Open when reading Auto Moderation Rule Update](auto-moderation-rule-update.md).
-<a id="auto-moderation-rule-delete"></a> - [Open when reading Auto Moderation Rule Delete](auto-moderation-rule-delete.md).
-<a id="auto-moderation-action-execution"></a> <a id="auto-moderation-action-execution-event-fields"></a> - [Open when reading Auto Moderation Action Execution](auto-moderation-action-execution.md).
-Auto Moderation Action Execution Event Fields
-<a id="channels"></a> <a id="channel-create"></a> - [Open when reading Channel Create](channels-channel-create.md).
-Channels
-<a id="channel-update"></a> - [Open when reading Channel Update](channels-channel-update.md).
-<a id="channel-delete"></a> - [Open when reading Channel Delete](channels-channel-delete.md).
-<a id="channel-info"></a> <a id="channel-info-structure"></a> - [Open when reading Channel Info](channels-channel-info.md).
-Channel Info Structure
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.
+- <a id="gateway-events-part-1"></a> [Open when reading gateway-events](gateway-events.md).
+- <a id="event-names"></a> [Open when reading Event Names](event-names.md).
+- <a id="payload-structure"></a> [Open when reading Payload Structure](payload-structure.md).
+  - <a id="example-gateway-event-payload"></a> [Example Gateway Event Payload](payload-structure.md#source-example-gateway-event-payload)
+- <a id="send-events"></a> [Open when reading Send Events](send-events.md).
+- <a id="identify"></a> [Open when reading Identify](send-events-identify.md).
+  - <a id="identify-structure"></a> [Identify Structure](send-events-identify.md#source-identify-structure)
+  - <a id="identify-connection-properties"></a> [Identify Connection Properties](send-events-identify.md#source-identify-connection-properties)
+  - <a id="example-identify"></a> [Example Identify](send-events-identify.md#source-example-identify)
+- <a id="resume"></a> [Open when reading Resume](send-events-resume.md).
+  - <a id="resume-structure"></a> [Resume Structure](send-events-resume.md#source-resume-structure)
+  - <a id="example-resume"></a> [Example Resume](send-events-resume.md#source-example-resume)
+- <a id="heartbeat"></a> [Open when reading Heartbeat](send-events-heartbeat.md).
+  - <a id="example-heartbeat"></a> [Example Heartbeat](send-events-heartbeat.md#source-example-heartbeat)
+- <a id="request-guild-members"></a> [Open when reading Request Guild Members](request-guild-members.md).
+  - <a id="request-guild-members-structure"></a> [Request Guild Members Structure](request-guild-members.md#source-request-guild-members-structure)
+  - <a id="example-request-guild-members"></a> [Example Request Guild Members](request-guild-members.md#source-example-request-guild-members)
+- <a id="request-soundboard-sounds"></a> [Open when reading Request Soundboard Sounds](request-soundboard-sounds.md).
+  - <a id="request-soundboard-sounds-structure"></a> [Request Soundboard Sounds Structure](request-soundboard-sounds.md#source-request-soundboard-sounds-structure)
+  - <a id="example-request-soundboard-sounds"></a> [Example Request Soundboard Sounds](request-soundboard-sounds.md#source-example-request-soundboard-sounds)
+- <a id="request-channel-info"></a> [Open when reading Request Channel Info](request-channel-info.md).
+  - <a id="request-channel-info-structure"></a> [Request Channel Info Structure](request-channel-info.md#source-request-channel-info-structure)
+  - <a id="example-request-channel-info"></a> [Example Request Channel Info](request-channel-info.md#source-example-request-channel-info)
+- <a id="update-voice-state"></a> [Open when reading Update Voice State](update-voice-state.md).
+  - <a id="gateway-voice-state-update-structure"></a> [Gateway Voice State Update Structure](update-voice-state.md#source-gateway-voice-state-update-structure)
+  - <a id="example-gateway-voice-state-update"></a> [Example Gateway Voice State Update](update-voice-state.md#source-example-gateway-voice-state-update)
+- <a id="update-presence"></a> [Open when reading Update Presence](request-channel-info-update-presence.md).
+  - <a id="gateway-presence-update-structure"></a> [Gateway Presence Update Structure](request-channel-info-update-presence.md#source-gateway-presence-update-structure)
+  - <a id="status-types"></a> [Status Types](request-channel-info-update-presence.md#source-status-types)
+  - <a id="example-gateway-presence-update"></a> [Example Gateway Presence Update](request-channel-info-update-presence.md#source-example-gateway-presence-update)
+- <a id="receive-events"></a> [Open when reading Receive Events](receive-events.md).
+- <a id="hello"></a> [Open when reading Hello](receive-events-hello.md).
+  - <a id="hello-structure"></a> [Hello Structure](receive-events-hello.md#source-hello-structure)
+  - <a id="example-hello"></a> [Example Hello](receive-events-hello.md#source-example-hello)
+- <a id="ready"></a> [Open when reading Ready](receive-events-ready.md).
+  - <a id="ready-event-fields"></a> [Ready Event Fields](receive-events-ready.md#source-ready-event-fields)
+- <a id="resumed"></a> [Open when reading Resumed](receive-events-resumed.md).
+- <a id="reconnect"></a> [Open when reading Reconnect](receive-events-reconnect.md).
+  - <a id="example-gateway-reconnect"></a> [Example Gateway Reconnect](receive-events-reconnect.md#source-example-gateway-reconnect)
+- <a id="invalid-session"></a> [Open when reading Invalid Session](receive-events-invalid-session.md).
+  - <a id="example-gateway-invalid-session"></a> [Example Gateway Invalid Session](receive-events-invalid-session.md#source-example-gateway-invalid-session)
+- <a id="application-command-permissions-update"></a> [Open when reading Application Command Permissions Update](application-command-permissions-update.md).
+  - <a id="application-commands"></a> [Application Commands](application-command-permissions-update.md#source-application-commands)
+- <a id="auto-moderation"></a> [Open when reading Auto Moderation](auto-moderation.md).
+- <a id="auto-moderation-rule-create"></a> [Open when reading Auto Moderation Rule Create](auto-moderation-rule-create.md).
+- <a id="auto-moderation-rule-update"></a> [Open when reading Auto Moderation Rule Update](auto-moderation-rule-update.md).
+- <a id="auto-moderation-rule-delete"></a> [Open when reading Auto Moderation Rule Delete](auto-moderation-rule-delete.md).
+- <a id="auto-moderation-action-execution"></a> [Open when reading Auto Moderation Action Execution](auto-moderation-action-execution.md).
+  - <a id="auto-moderation-action-execution-event-fields"></a> [Auto Moderation Action Execution Event Fields](auto-moderation-action-execution.md#source-auto-moderation-action-execution-event-fields)
+- <a id="channel-create"></a> [Open when reading Channel Create](channels-channel-create.md).
+  - <a id="channels"></a> [Channels](channels-channel-create.md#source-channels)
+- <a id="channel-update"></a> [Open when reading Channel Update](channels-channel-update.md).
+- <a id="channel-delete"></a> [Open when reading Channel Delete](channels-channel-delete.md).
+- <a id="channel-info"></a> [Open when reading Channel Info](channels-channel-info.md).
+  - <a id="channel-info-structure"></a> [Channel Info Structure](channels-channel-info.md#source-channel-info-structure)
