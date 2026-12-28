@@ -17,7 +17,7 @@ Run a local development application.
 
 ## Overview
 
-Covers: Run Your Application Locally; Supported Platforms: Web, iOS, Android.
+Contents: Run Your Application Locally; Supported Platforms: Web, iOS, Android.
 
 ## Run Your Application Locally
 

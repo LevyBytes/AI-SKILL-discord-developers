@@ -9,7 +9,7 @@ Context: Discord developer reference: Guild scheduled event object
 
 ## Overview
 
-Covers: Guild Scheduled Event Object; Guild Template Object.
+Contents: Guild Scheduled Event Object; Guild Template Object.
 
 ## Guild Scheduled Event Object
 

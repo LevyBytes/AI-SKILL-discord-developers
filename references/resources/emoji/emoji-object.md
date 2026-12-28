@@ -9,7 +9,7 @@ Context: Discord developer reference: Emoji object
 
 ## Overview
 
-Covers: Emoji Object; Entitlement Object.
+Contents: Emoji Object; Entitlement Object.
 
 ## Emoji Object
 

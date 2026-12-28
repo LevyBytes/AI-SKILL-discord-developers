@@ -9,7 +9,7 @@ Context: Discord developer reference: Application object
 
 ## Overview
 
-Covers: Application Object; Application Role Connection Metadata Object.
+Contents: Application Object; Application Role Connection Metadata Object.
 
 ## Application Object
 

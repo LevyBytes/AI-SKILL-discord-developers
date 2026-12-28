@@ -9,7 +9,7 @@ Context: Discord developer reference: Overview
 
 ## Overview
 
-Covers: Overview.
+Contents: Overview.
 
 ## Overview
 

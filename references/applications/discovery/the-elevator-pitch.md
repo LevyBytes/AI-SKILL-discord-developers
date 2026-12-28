@@ -9,7 +9,7 @@ Context: Discord developer reference: The elevator pitch
 
 ## Overview
 
-Covers: The Elevator Pitch; Step 1: Verify Your App; App Directory.
+Contents: The Elevator Pitch; Step 1: Verify Your App; App Directory.
 
 ## The Elevator Pitch
 

@@ -9,7 +9,7 @@
 
 ## Overview
 
-Covers: SKU creation and the parts that make up a Premium App.
+Contents: SKU creation and the parts that make up a Premium App.
 
 ## Creating a SKU
 

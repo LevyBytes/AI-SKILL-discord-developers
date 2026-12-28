@@ -9,7 +9,7 @@ Context: Discord developer reference: Understanding rich presence data
 
 ## Overview
 
-Covers: Understanding Rich Presence Data; Discord Game Shops.
+Contents: Understanding Rich Presence Data; Discord Game Shops.
 
 ## Understanding Rich Presence Data
 

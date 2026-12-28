@@ -9,7 +9,7 @@ Context: Discord developer reference: Activity instance management
 
 ## Overview
 
-Covers: Activity Instance Management; Activity Proxy Considerations; Cache Busting.
+Contents: Activity Instance Management; Activity Proxy Considerations; Cache Busting.
 
 ## Activity Instance Management
 

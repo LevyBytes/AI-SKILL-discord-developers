@@ -9,7 +9,7 @@ Context: Discord developer reference: Invite object
 
 ## Overview
 
-Covers: Invite Object; Lobby Object.
+Contents: Invite Object; Lobby Object.
 
 ## Invite Object
 

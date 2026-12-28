@@ -9,5 +9,5 @@ Context: Discord developer reference: Overview
 
 ## Overview
 
-Topics: Usernames and Nicknames; Voice State Object.
+Contents: Usernames and Nicknames; Voice State Object.
 

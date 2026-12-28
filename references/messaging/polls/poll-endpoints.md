@@ -9,7 +9,7 @@
 
 ## Overview
 
-Covers: Poll Endpoints; SKU Object; Soundboard Sound Object; Stage Instance Object.
+Contents: Poll Endpoints; SKU Object; Soundboard Sound Object; Stage Instance Object.
 
 ## Poll Endpoints
 

@@ -9,7 +9,7 @@
 
 ## Overview
 
-Includes: Monetization enablement steps; Subscription types.
+Contents: Monetization enablement steps; Subscription types.
 
 <a id="source-implementing-iap-for-activities-implementing-one-time-purchases"></a> <a id="source-overview"></a>
 
@@ -19,4 +19,4 @@ Includes: Monetization enablement steps; Subscription types.
 
 ## Overview
 
-Includes: Key Concepts; Types of One-Time Purchases.
+Contents: Key Concepts; Types of One-Time Purchases.

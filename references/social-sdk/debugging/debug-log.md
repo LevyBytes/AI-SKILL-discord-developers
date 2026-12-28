@@ -9,7 +9,7 @@
 
 ## Overview
 
-Covers: Debug & Log; Overview; Use a font family that supports Unicode.
+Contents: Debug & Log; Overview; Use a font family that supports Unicode.
 
 ## Debug & Log
 

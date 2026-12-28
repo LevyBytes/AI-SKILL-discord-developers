@@ -9,7 +9,7 @@
 
 ## Overview
 
-Scope in this file: linking player accounts, Discord multiplayer features, monetization surfaces, bot entry points, game claiming, and community-server setup.
+Contents: linking player accounts, Discord multiplayer features, monetization surfaces, bot entry points, game claiming, and community-server setup.
 
 <a id="source-components-discovery-game-profiles-interactions-"></a> <a id="source-overview"></a>
 
@@ -19,4 +19,4 @@ Scope in this file: linking player accounts, Discord multiplayer features, monet
 
 ## Overview
 
-Scope in this file: components and modals, discovery surfaces, game profiles, command entry points, authentication choices, SDK selection, app capabilities, account linking, and incoming webhook usage.
+Contents: components and modals, discovery surfaces, game profiles, command entry points, authentication choices, SDK selection, app capabilities, account linking, and incoming webhook usage.

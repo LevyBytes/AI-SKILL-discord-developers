@@ -9,7 +9,7 @@ Context: Discord developer reference: Sticker object
 
 ## Overview
 
-Covers: Sticker Object; Subscription Object.
+Contents: Sticker Object; Subscription Object.
 
 ## Sticker Object
 

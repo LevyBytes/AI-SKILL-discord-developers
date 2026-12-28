@@ -9,7 +9,7 @@
 
 ## Overview
 
-Covers: Core Concepts Overview; Messaging & Communication.
+Contents: Core Concepts Overview; Messaging & Communication.
 
 ## Core Concepts Overview
 

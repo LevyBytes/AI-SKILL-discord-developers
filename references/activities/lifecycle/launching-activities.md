@@ -9,7 +9,7 @@
 
 ## Overview
 
-Covers: Launching Activities; Build Your First Discord Activity.
+Contents: Launching Activities; Build Your First Discord Activity.
 
 ## Launching Activities
 
