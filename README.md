@@ -2,275 +2,332 @@
 
 ![Discord Developers agent skill: Bots + Commands, Gateway + REST API, Activities + Social SDK](.github/readme-banner.svg)
 
-Gives Claude Code, Codex and other coding agents the Discord developer documentation as 2,724 reference pages, so they can check endpoints, Gateway events and intents, interaction responses, permissions and rate limits before they write bot or app code. It also covers Activities, the Embedded App SDK and the Social SDK for C++, Unity and Unreal.
+Discord developer documentation, structured as 2,734 reference pages for AI coding agents. Scripts will be added as they are developed or contributed.
 
-**Status: early draft.** The reference pages are in place; scripts, assets and evaluations will be added over time.
+## Scope
 
-## Install
+This skill covers Discord bots and apps: the REST API, Gateway events and intents, commands, interactions, components, OAuth2, permissions, rate limits, webhooks and monetization. It also covers Activities, the Embedded App SDK, Rich Presence and the Social SDK for C++, Unity and Unreal.
 
-### Quick install
-
-This needs [Node.js](https://nodejs.org/en/download) 22.20 or newer and [Git](https://git-scm.com/downloads), and uses the open source [skills CLI](https://github.com/vercel-labs/skills):
-
-```sh
-npx skills add LevyBytes/AI-SKILL-discord-developers
-```
-
-It asks which of your agents should get the skill, and whether to install it for the current project or your whole account. The CLI sends anonymous usage data to [skills.sh](https://www.skills.sh/), such as the repository, the skill and the agents you chose, and asks it for the skill's security audit results. Setting `DISABLE_TELEMETRY=1` turns off both.
-
-### One copy for every agent
-
-These commands make a skills folder, copy this skill into it, and link it into the folders Claude Code and Codex load skills from. Linking saves storage space: every agent and project uses the one copy in the skills folder instead of keeping a duplicate of its own, and an update to that copy reaches all of them. The example keeps the skills folder at `D:\dev\SKILLS` on Windows and `~/dev/SKILLS` on Linux, and names it with an environment variable, `DEVSKILLS`; any folder works. Copying the repository needs [Git](https://git-scm.com/downloads).
-
-<details>
-<summary>Windows directions - expand for commands</summary>
-
-These commands run in PowerShell.
-
-[`install_skill.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/install_skill.py), from the skill-drafting skill, does every step in this section in one run. It needs Python 3.12 or newer and Git. It prints each step as it goes; without `--apply` it prints the plan and changes nothing.
-
-This downloads `install_skill.py` into the current folder:
-
-```powershell
-Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/LevyBytes/AI-skill-drafting/HEAD/scripts/install_skill.py" -OutFile install_skill.py
-```
-
-This installs the skill: it saves `DEVSKILLS` as `D:\dev\SKILLS` for your Windows account when it is not saved yet, makes the folders, copies the repository into `SKILLS\discord-developers` and links it into `~/.claude/skills` and `~/.agents/skills`. Open a new terminal afterwards so it has `DEVSKILLS`:
-
-```powershell
-python install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-discord-developers --skills-root "D:\dev\SKILLS" --apply
-```
-
-To run each step yourself instead:
-
-This saves `DEVSKILLS` for your Windows account, so every terminal opened from now on has it:
-
-```powershell
-setx DEVSKILLS "D:\dev\SKILLS"
-```
-
-This sets `DEVSKILLS` in the current terminal too, since `setx` reaches only terminals opened afterwards:
-
-```powershell
-$env:DEVSKILLS = "D:\dev\SKILLS"
-```
-
-This makes the `dev` folder on drive D:, and changes nothing if it already exists:
-
-```powershell
-New-Item -ItemType Directory -Force -Path "D:\dev"
-```
-
-This makes the `SKILLS` folder inside `dev`, at the path `DEVSKILLS` holds:
-
-```powershell
-New-Item -ItemType Directory -Force -Path $env:DEVSKILLS
-```
-
-This copies the skill's repository into a folder of the skill's own name, `discord-developers`, without the repository's `AI-SKILL-` prefix:
-
-```powershell
-git clone https://github.com/LevyBytes/AI-SKILL-discord-developers "$env:DEVSKILLS\discord-developers"
-```
-
-Linking takes four commands, which make the agents' skills folders and link the skill into them. [`link_skills.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/link_skills.py), from the skill-drafting skill, does all four in one run, and these two commands use it instead.
-
-This copies the skill-drafting skill, which holds the script, into `SKILLS` the same way:
-
-```powershell
-git clone https://github.com/LevyBytes/AI-skill-drafting "$env:DEVSKILLS\skill-drafting"
-```
-
-This links the skill into `~/.claude/skills` and `~/.agents/skills`, making either folder when it is missing. The script reads the skills folder from `DEVSKILLS`, needs Python 3.12 or newer, and links every skill in `SKILLS` when `--skill` is left out:
-
-```powershell
-python "$env:DEVSKILLS\skill-drafting\scripts\link_skills.py" --skill discord-developers --apply
-```
-
-Without the script, these four commands do the same by hand:
-
-This makes Claude Code's personal skills folder, `~/.claude/skills`, and changes nothing if it already exists:
-
-```powershell
-New-Item -ItemType Directory -Force -Path "$HOME\.claude\skills"
-```
-
-This links the skill into it as a directory junction, a Windows folder link that needs no administrator rights, so Claude Code loads the copy in `SKILLS`:
-
-```powershell
-New-Item -ItemType Junction -Path "$HOME\.claude\skills\discord-developers" -Target "$env:DEVSKILLS\discord-developers"
-```
-
-This makes Codex's personal skills folder, `~/.agents/skills`, and changes nothing if it already exists:
-
-```powershell
-New-Item -ItemType Directory -Force -Path "$HOME\.agents\skills"
-```
-
-This links the skill into it the same way, so Codex loads the same copy:
-
-```powershell
-New-Item -ItemType Junction -Path "$HOME\.agents\skills\discord-developers" -Target "$env:DEVSKILLS\discord-developers"
-```
-
-</details>
-
-<details>
-<summary>Linux directions - expand for commands</summary>
-
-These commands run in bash.
-
-[`install_skill.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/install_skill.py), from the skill-drafting skill, does every step in this section in one run. It needs Python 3.12 or newer and Git. It prints each step as it goes; without `--apply` it prints the plan and changes nothing.
-
-This downloads `install_skill.py` into the current folder:
-
-```sh
-curl -fsSLO https://raw.githubusercontent.com/LevyBytes/AI-skill-drafting/HEAD/scripts/install_skill.py
-```
-
-This installs the skill: it saves `DEVSKILLS` as `~/dev/SKILLS` in your shell's startup file when it is not saved yet, makes the folders, copies the repository into `SKILLS/discord-developers` and links it into `~/.claude/skills` and `~/.agents/skills`. Open a new terminal afterwards so it has `DEVSKILLS`:
-
-```sh
-python3 install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-discord-developers --skills-root ~/dev/SKILLS --apply
-```
-
-To run each step yourself instead:
-
-This saves `DEVSKILLS` in `~/.bashrc`, so every terminal opened from now on has it:
-
-```sh
-echo 'export DEVSKILLS="$HOME/dev/SKILLS"' >> ~/.bashrc
-```
-
-This sets `DEVSKILLS` in the current terminal too, since bash reads `~/.bashrc` only when a terminal starts:
-
-```sh
-export DEVSKILLS="$HOME/dev/SKILLS"
-```
-
-This makes the `dev` folder in your home folder, and changes nothing if it already exists:
-
-```sh
-mkdir -p ~/dev
-```
-
-This makes the `SKILLS` folder inside `dev`, at the path `DEVSKILLS` holds:
-
-```sh
-mkdir -p "$DEVSKILLS"
-```
-
-This copies the skill's repository into a folder of the skill's own name, `discord-developers`, without the repository's `AI-SKILL-` prefix:
-
-```sh
-git clone https://github.com/LevyBytes/AI-SKILL-discord-developers "$DEVSKILLS/discord-developers"
-```
-
-Linking takes four commands, which make the agents' skills folders and link the skill into them. [`link_skills.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/link_skills.py), from the skill-drafting skill, does all four in one run, and these two commands use it instead.
-
-This copies the skill-drafting skill, which holds the script, into `SKILLS` the same way:
-
-```sh
-git clone https://github.com/LevyBytes/AI-skill-drafting "$DEVSKILLS/skill-drafting"
-```
-
-This links the skill into `~/.claude/skills` and `~/.agents/skills`, making either folder when it is missing. The script reads the skills folder from `DEVSKILLS`, needs Python 3.12 or newer, and links every skill in `SKILLS` when `--skill` is left out:
-
-```sh
-python3 "$DEVSKILLS/skill-drafting/scripts/link_skills.py" --skill discord-developers --apply
-```
-
-Without the script, these four commands do the same by hand:
-
-This makes Claude Code's personal skills folder, `~/.claude/skills`, and changes nothing if it already exists:
-
-```sh
-mkdir -p ~/.claude/skills
-```
-
-This links the skill into it as a symbolic link, so Claude Code loads the copy in `SKILLS`:
-
-```sh
-ln -s "$DEVSKILLS/discord-developers" ~/.claude/skills/discord-developers
-```
-
-This makes Codex's personal skills folder, `~/.agents/skills`, and changes nothing if it already exists:
-
-```sh
-mkdir -p ~/.agents/skills
-```
-
-This links the skill into it the same way, so Codex loads the same copy:
-
-```sh
-ln -s "$DEVSKILLS/discord-developers" ~/.agents/skills/discord-developers
-```
-
-</details>
-
-## Supported agents
-
-This is a standard [Agent Skills](https://agentskills.io/) folder. The shared copy above is linked into both folders in this table, so every agent listed can find it.
-
-| Agent | Loads the skill from | Name for `npx skills add --agent` |
-| --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills` | `claude-code` |
-| [Codex](https://developers.openai.com/codex/skills) | `~/.agents/skills` | `codex` |
-| [Google Antigravity](https://antigravity.google/docs/skills) app and CLI | `~/.agents/skills` | `antigravity-cli` |
-| [GitHub Copilot](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | `~/.agents/skills` | `github-copilot` |
-| [Cursor](https://cursor.com/docs/skills) | `~/.agents/skills` | `cursor` |
-| [Pi](https://pi.dev/docs/latest/skills) | `~/.agents/skills` | `pi` |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/HEAD/packages/skill/skill-filesystem/README.md) | `~/.agents/skills` | none of its own; installing for `codex` fills the folder it reads |
-
-The standalone Antigravity IDE is not in the table, because the shared copy does not reach it: it loads skills for your whole account from `~/.gemini/config/skills`. To install it there, add `--agent antigravity --global` to the quick install command.
-
-The skill is used with Claude Code and Codex. For the other agents, the folder comes from each agent's own documentation, and the skill has not been tried in them yet.
-
-## Use
-
-Ask your agent about a Discord bot or app as usual; it loads the skill when a task matches. You can also call it by name with `/discord-developers` in Claude Code or `$discord-developers` in Codex.
-
-- "Why does my bot get a DisallowedIntents error, and how are privileged intents enabled?"
-- "My command takes longer than 3 seconds. How do I defer the response and send a follow-up?"
-- "How do I show a modal in response to a button click?"
-- "How do I set Rich Presence from a C++ game with the Social SDK?"
-
-## What's inside
+## Skill Contents
 
 | Area | Pages | Covers |
 | --- | ---: | --- |
 | [Commands and interaction responses](references/interactions-index.md) | 81 | Application commands and options, receiving and validating interactions, responses, deferrals and follow-ups |
 | [Message and modal components](references/topics-components.json) | 68 | Buttons, select menus, layout and content components, checkboxes and radio groups, modals |
 | [Gateway and event delivery](references/gateway-index.md) | 259 | Connection lifecycle, intents and privileged intents, dispatch events, webhook events, the voice Gateway |
-| [API conventions, authorization and transport](references/topics-http-auth.json) | 136 | API versions and conventions, OAuth2, permissions, rate limits, opcodes and error codes, RPC, teams |
+| [API conventions, authorization and transport](references/topics-http-auth.json) | 138 | API versions and conventions, OAuth2, permissions, rate limits, opcodes and error codes, RPC, teams |
 | [Guilds, moderation and scheduled events](references/topics-guilds.json) | 120 | Guilds, members, roles, audit logs, auto moderation, scheduled events |
 | [Channels, messages and webhooks](references/topics-messaging.json) | 128 | Channels, threads and forums, messages, attachments, reactions, webhooks |
 | [Applications, users, invites and other resources](references/topics-resources.json) | 147 | Applications, invites, polls, SKUs, soundboard, users, connections, linked roles |
 | [Apps, onboarding and discovery](references/topics-applications.json) | 244 | Choosing an app type, first bots, libraries, verification and discovery, user-installable apps, hosting |
 | [Monetization and game presence](references/topics-commerce.json) | 138 | Premium features and subscriptions, Activity storefronts and in-app purchases, Rich Presence assets, emoji and stickers |
-| [Activities and Embedded App SDK](references/activities-index.md) | 393 | Creating Activities, local development, multiplayer instances, launching, the Embedded App SDK |
+| [Activities and Embedded App SDK](references/activities-index.md) | 399 | Creating Activities, local development, multiplayer instances, launching, the Embedded App SDK |
 | [Social SDK concepts and design](references/topics-social-core.json) | 278 | Social SDK features, branding, settings, debugging, marketing, moderation and voice muting |
 | [Social SDK identity and friends](references/topics-social-identity.json) | 241 | Account linking, provisional accounts, display names, relationships, unified friends lists |
 | [Social SDK game communication](references/topics-social-play.json) | 151 | Lobbies and linked text channels, game invites, voice, direct messages, Rich Presence |
 | [Native and engine SDK integration](references/native-sdk-index.md) | 127 | C++, Unity and Unreal project setup and complete integration examples |
-| [Dated developer changelog](references/topics-changelog.json) | 212 | Dated changes to the API and SDKs |
+| [Dated developer changelog](references/topics-changelog.json) | 214 | Dated changes to the API and SDKs |
 
-The [API contract checks](references/api/reading-contracts.md) explain what to confirm (authorization, delivery mode, API version) before relying on a page. Bundled pages are a snapshot; they do not establish current service behavior.
+The [API contract checks](references/api/reading-contracts.md) explain what to confirm before relying on a page: authorization, delivery mode and API version.
 
-## When agents load this skill
+## Example Queries
 
-Use when building Discord apps or bots: HTTP/REST endpoints and objects, Gateway events/intents/opcodes, commands, interactions, message/modal components, OAuth2, permissions, rate limits, webhooks, guilds, channels, users, messages, monetization, Activities/Embedded App SDK, Rich Presence or C++/Unity/Unreal Social SDK integration. Not for ordinary end-user Discord use or unrelated services.
+- "Why does my bot get a DisallowedIntents error, and how are privileged intents enabled?"
+- "My command takes longer than 3 seconds. How do I defer the response and send a follow-up?"
+- "How do I show a modal in response to a button click?"
+- "How do I set Rich Presence from a C++ game with the Social SDK?"
 
-## The work behind the references
+The skill loads automatically when a request matches its scope. It can also be called by name: `/discord-developers` in Claude Code, `$discord-developers` in Codex.
 
-The documentation is interpreted into subject catalogs with explicit API fields, setup links and version conditions. Dated changes have their own chronological catalog, while current-task routes lead to the corresponding API or SDK subject.
+## Installation
+
+### Installation with npx
+
+**Requirements:** [Node.js](https://nodejs.org/en/download) 22.20 or later, and [Git](https://git-scm.com/downloads).
+
+```sh
+npx skills add LevyBytes/AI-SKILL-discord-developers
+```
+
+The [skills CLI](https://github.com/vercel-labs/skills) prompts for the agents and for project or account installation. It sends anonymous usage data to [skills.sh](https://www.skills.sh/). Set `DISABLE_TELEMETRY=1` to disable this.
+
+### Shared Installation
+
+One copy of the skill is stored in a central folder and linked into each agent's skills folder, so all agents and projects use the same copy.
+
+Links also enable and disable skills on demand, so context is optimized for each task. Agents load the name and description of every linked skill into context; linking the skills a task needs keeps that context focused.
+
+- **Enable:** link the skill into an agent's skills folder. In Claude Code and Codex, a link in a project's `.claude/skills` or `.agents/skills` folder enables it for that project.
+- **Disable:** remove the link. The skill stays in the central folder, ready to be linked again.
+
+The examples use `D:\SKILLS` on Windows and `~/SKILLS` on Linux, stored in the environment variable `$env:SKILLS` (`$SKILLS` on Linux). Any folder and variable name can be used.
+
+A scripted installation is available from my [skill-drafting](https://github.com/LevyBytes/AI-skill-drafting) skill, which holds agent skills to a higher standard than the [Agent Skills specification](https://agentskills.io/specification) and links one copy to all your agents to save storage space and share improvements. One command saves the variable, creates the folders, clones the skill and links it into `~/.claude/skills` and `~/.agents/skills`. A second command links it for Google Antigravity. `--skills-root` sets the folder and `--variable` sets the variable name.
+
+<details>
+<summary>Windows directions - expand for commands</summary>
+
+#### Scripted Installation
+
+**Requirements:** Python 3.12 or later, and Git.
+
+1. Download [`install_skill.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/install_skill.py):
+
+   ```powershell
+   Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/LevyBytes/AI-skill-drafting/HEAD/scripts/install_skill.py" -OutFile install_skill.py
+   ```
+
+2. Preview the plan:
+
+   ```powershell
+   python install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-discord-developers --skills-root "D:\SKILLS" --variable SKILLS
+   ```
+
+3. Install the skill:
+
+   ```powershell
+   python install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-discord-developers --skills-root "D:\SKILLS" --variable SKILLS --apply
+   ```
+
+4. Link the skill for Google Antigravity:
+
+   ```powershell
+   python install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-discord-developers --skills-root "D:\SKILLS" --variable SKILLS --into "$HOME\.gemini\config\skills" --apply
+   ```
+
+5. Open a new terminal to load `SKILLS`.
+
+#### Manual Installation
+
+**Requirements:** Git.
+
+1. Save `SKILLS` for the Windows account:
+
+   ```powershell
+   setx SKILLS "D:\SKILLS"
+   ```
+
+2. Set `SKILLS` in the current terminal:
+
+   ```powershell
+   $env:SKILLS = "D:\SKILLS"
+   ```
+
+3. Create the `SKILLS` folder:
+
+   ```powershell
+   New-Item -ItemType Directory -Force -Path $env:SKILLS
+   ```
+
+4. Clone the skill:
+
+   ```powershell
+   git clone https://github.com/LevyBytes/AI-SKILL-discord-developers "$env:SKILLS\discord-developers"
+   ```
+
+5. Create the Claude Code skills folder:
+
+   ```powershell
+   New-Item -ItemType Directory -Force -Path "$HOME\.claude\skills"
+   ```
+
+6. Link the skill for Claude Code:
+
+   ```powershell
+   New-Item -ItemType Junction -Path "$HOME\.claude\skills\discord-developers" -Target "$env:SKILLS\discord-developers"
+   ```
+
+7. Create the skills folder shared by the other agents:
+
+   ```powershell
+   New-Item -ItemType Directory -Force -Path "$HOME\.agents\skills"
+   ```
+
+8. Link the skill for the other agents:
+
+   ```powershell
+   New-Item -ItemType Junction -Path "$HOME\.agents\skills\discord-developers" -Target "$env:SKILLS\discord-developers"
+   ```
+
+9. Create the Google Antigravity skills folder:
+
+   ```powershell
+   New-Item -ItemType Directory -Force -Path "$HOME\.gemini\config\skills"
+   ```
+
+10. Link the skill for Google Antigravity:
+
+    ```powershell
+    New-Item -ItemType Junction -Path "$HOME\.gemini\config\skills\discord-developers" -Target "$env:SKILLS\discord-developers"
+    ```
+
+#### Enabling and Disabling the Skill
+
+- Disable the skill in Claude Code:
+
+  ```powershell
+  (Get-Item "$HOME\.claude\skills\discord-developers").Delete()
+  ```
+
+- Disable the skill in the other agents:
+
+  ```powershell
+  (Get-Item "$HOME\.agents\skills\discord-developers").Delete()
+  ```
+
+- Disable the skill in Google Antigravity:
+
+  ```powershell
+  (Get-Item "$HOME\.gemini\config\skills\discord-developers").Delete()
+  ```
+
+- Enable the skill again with the link commands in steps 6, 8 and 10 of Manual Installation.
+
+</details>
+
+<details>
+<summary>Linux directions - expand for commands</summary>
+
+#### Scripted Installation
+
+**Requirements:** Python 3.12 or later, and Git.
+
+1. Download [`install_skill.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/install_skill.py):
+
+   ```sh
+   curl -fsSLO https://raw.githubusercontent.com/LevyBytes/AI-skill-drafting/HEAD/scripts/install_skill.py
+   ```
+
+2. Preview the plan:
+
+   ```sh
+   python3 install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-discord-developers --skills-root ~/SKILLS --variable SKILLS
+   ```
+
+3. Install the skill:
+
+   ```sh
+   python3 install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-discord-developers --skills-root ~/SKILLS --variable SKILLS --apply
+   ```
+
+4. Link the skill for Google Antigravity:
+
+   ```sh
+   python3 install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-discord-developers --skills-root ~/SKILLS --variable SKILLS --into ~/.gemini/config/skills --apply
+   ```
+
+5. Open a new terminal to load `SKILLS`.
+
+#### Manual Installation
+
+**Requirements:** Git.
+
+1. Save `SKILLS` in `~/.bashrc`:
+
+   ```sh
+   echo 'export SKILLS="$HOME/SKILLS"' >> ~/.bashrc
+   ```
+
+2. Set `SKILLS` in the current terminal:
+
+   ```sh
+   export SKILLS="$HOME/SKILLS"
+   ```
+
+3. Create the `SKILLS` folder:
+
+   ```sh
+   mkdir -p "$SKILLS"
+   ```
+
+4. Clone the skill:
+
+   ```sh
+   git clone https://github.com/LevyBytes/AI-SKILL-discord-developers "$SKILLS/discord-developers"
+   ```
+
+5. Create the Claude Code skills folder:
+
+   ```sh
+   mkdir -p ~/.claude/skills
+   ```
+
+6. Link the skill for Claude Code:
+
+   ```sh
+   ln -s "$SKILLS/discord-developers" ~/.claude/skills/discord-developers
+   ```
+
+7. Create the skills folder shared by the other agents:
+
+   ```sh
+   mkdir -p ~/.agents/skills
+   ```
+
+8. Link the skill for the other agents:
+
+   ```sh
+   ln -s "$SKILLS/discord-developers" ~/.agents/skills/discord-developers
+   ```
+
+9. Create the Google Antigravity skills folder:
+
+   ```sh
+   mkdir -p ~/.gemini/config/skills
+   ```
+
+10. Link the skill for Google Antigravity:
+
+    ```sh
+    ln -s "$SKILLS/discord-developers" ~/.gemini/config/skills/discord-developers
+    ```
+
+#### Enabling and Disabling the Skill
+
+- Disable the skill in Claude Code:
+
+  ```sh
+  rm ~/.claude/skills/discord-developers
+  ```
+
+- Disable the skill in the other agents:
+
+  ```sh
+  rm ~/.agents/skills/discord-developers
+  ```
+
+- Disable the skill in Google Antigravity:
+
+  ```sh
+  rm ~/.gemini/config/skills/discord-developers
+  ```
+
+- Enable the skill again with the link commands in steps 6, 8 and 10 of Manual Installation.
+
+</details>
+
+## Supported Agents
+
+| Agent | Skills folder |
+| --- | --- |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills` |
+| [Codex](https://developers.openai.com/codex/skills) | `~/.agents/skills` |
+| [Google Antigravity](https://antigravity.google/docs/skills) | `~/.gemini/config/skills` |
+| [GitHub Copilot](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | `~/.agents/skills` |
+| [Cursor](https://cursor.com/docs/skills) | `~/.agents/skills` |
+| [Pi](https://pi.dev/docs/latest/skills) | `~/.agents/skills` |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/HEAD/packages/skill/skill-filesystem/README.md) | `~/.agents/skills` |
+
+## Skill Conformance
+
+This skill meets the [Agent Skills specification](https://agentskills.io/specification), the open standard originally developed by Anthropic, and exceeds its format requirements.
 
 ## Contributing
 
-Pull requests are accepted from approved contributors only. To propose a fix or a feature, first open an issue that describes the change your pull request would make, such as an endpoint page that is wrong or out of date and the Discord documentation it should match. The maintainer reviews the issue and your GitHub account, then approves or declines. New maintainers are approved the same way. See [CONTRIBUTING](.github/CONTRIBUTING.md).
+Pull requests are accepted from approved contributors. Open an issue that describes the proposed change; the maintainer reviews the issue and the GitHub account before approval. See [CONTRIBUTING](.github/CONTRIBUTING.md). This is to deal with the unsolicited advertisements and bot spam that now permeate the GitHub community.
 
-## Sources and license
+## Sources and License
 
-Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://docs.discord.com/developers/intro) when dealing with defects or issues that may come up from interpreting this skill's references.
+The reference pages are interpreted from the [official documentation](https://docs.discord.com/developers/intro). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](LICENSE). Part of the [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library.
+Licensed under **Apache-2.0**; see [LICENSE](LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
